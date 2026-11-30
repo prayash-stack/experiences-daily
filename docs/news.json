@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T10:16:32.825Z",
+ "updatedAt": "2026-11-30T11:29:34.047Z",
  "sources": [
   {
    "category": "Headout",
@@ -11,31 +11,31 @@
    "category": "Live entertainment",
    "url": "https://news.google.com/rss/search?q=%22live%20entertainment%22%20(venue%20OR%20ticketing%20OR%20%22immersive%20experience%22%20OR%20concert%20OR%20arena)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 54
+   "count": 63
   },
   {
    "category": "Live entertainment",
    "url": "https://news.google.com/rss/search?q=%22Ticketmaster%22%20OR%20%22Live%20Nation%22%20OR%20%22AXS%22%20(earnings%20OR%20acquisition%20OR%20expansion%20OR%20lawsuit%20OR%20market%20OR%20ticketing)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 53
+   "count": 81
   },
   {
    "category": "Live entertainment",
    "url": "https://news.google.com/rss/search?q=%22Dice.fm%22%20OR%20%22SeatGeek%22%20OR%20%22StubHub%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "category": "Live entertainment",
    "url": "https://news.google.com/rss/search?q=%22live%20entertainment%20market%22%20OR%20%22concert%20industry%22%20OR%20%22live%20music%20industry%22%20OR%20%22theatre%20industry%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "category": "Live entertainment",
    "url": "https://news.google.com/rss/search?q=site%3Ablooloop.com%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "category": "Competitors",
@@ -47,13 +47,13 @@
    "category": "Competitors",
    "url": "https://news.google.com/rss/search?q=%22GetYourGuide%22%20OR%20%22Viator%22%20OR%20%22Klook%22%20OR%20%22Tiqets%22%20OR%20%22KKday%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "category": "Competitors",
    "url": "https://news.google.com/rss/search?q=%22Airbnb%20Experiences%22%20OR%20%22Musement%22%20OR%20%22Civitatis%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 7
   },
   {
    "category": "Competitors",
@@ -65,25 +65,25 @@
    "category": "Competitors",
    "url": "https://news.google.com/rss/search?q=%22Tripadvisor%22%20(Viator%20OR%20TheFork%20OR%20acquisition%20OR%20subscription%20OR%20earnings%20OR%20OTA)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 41
+   "count": 39
   },
   {
    "category": "Experiences economy",
    "url": "https://news.google.com/rss/search?q=%22tours%20and%20activities%22%20(booking%20OR%20platform%20OR%20operators%20OR%20market%20OR%20startup)%20OR%20%22attractions%20industry%22%20OR%20%22experience%20economy%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "category": "Travel tech & funding",
    "url": "https://news.google.com/rss/search?q=(%22travel%20tech%22%20OR%20%22travel%20technology%22%20OR%20traveltech)%20(funding%20OR%20funded%20OR%20raises%20OR%20raised%20OR%20acquisition%20OR%20acquires%20OR%20startup%20OR%20%22Series%20A%22%20OR%20%22Series%20B%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "category": "Industry reads",
    "url": "https://news.google.com/rss/search?q=site%3Aphocuswire.com%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "count": 14
+   "count": 16
   },
   {
    "category": "Industry reads",
@@ -101,26 +101,350 @@
    "category": "India travel",
    "url": "https://news.google.com/rss/search?q=%22MakeMyTrip%22%20OR%20%22ixigo%22%20OR%20%22Cleartrip%22%20OR%20%22EaseMyTrip%22%20OR%20%22Thrillophilia%22%20OR%20%22Yatra%20Online%22%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "count": 31
+   "count": 27
   }
  ],
  "ai": null,
  "items": [
   {
-   "title": "Explained: Citi Rewards Card blacklist for travel-related transactions",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2t2Yi1qdy1pVWhfUHEyRldoOHFUUHVKUjdNOW5Kd2NVTktiYzcwcm5JVkpFcFBtc1VBZVB2RVhacWVYZjZBc1cyVmw1WXlxQjJBT3ItZ3RxRG5JOGsyaVgyWFpZMlQ2bE5CNTJCTXJMb1k0Yllub2tlcll6X2YyMkg0LWFqTkd6NlRncGtfQXpXSk9aelNna1JNMFNiX0xmcUIybg?oc=5",
-   "source": "The MileLion",
+   "title": "Disgusting Food Museum to make UK debut at The Historic Dockyard Chatham",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TNlhOWkMxS01JNEl4d2VuYTFWLXJ5cDFtWk9lUHprallWWjR0TmM5TElST3lqbk9nazdqSGpCMjFYQXNscHd5RFhnZnJBdDVVZTBjTHNsaW9zbjkwVHVyc2M5XzhOY2s?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T11:20:45.000Z",
+   "keepDays": 21,
+   "country": "UK"
+  },
+  {
+   "title": "Tripadvisor board adopts poison pill (TRIP:NASDAQ)",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFhfaExFRnZtODR4THJkLXdSdFp4MlAzamhSS2ZRWkozNG5Za214YjRxNE1hdUJhUEhoRFNHWUJtVUZmd3NKejlPcGF2TVhuTWdwek1aeU5oSUtyRGF1YVU4MTNpYXlnaTdhY3V2WEpiYjhyU3VUYURzOWVKWnpRRDJDN3o0UFkzM2lmQjVDOXZLX2hFOERfR3h3djZtV1RfT2VyS0htT1g2WTJ4b3Q3Z2NZTi1XS04wcmVwNmxtZXpqVkt2NC15aFlJOWhnR250WjM0UTVR?oc=5",
+   "source": "Seeking Alpha",
    "category": "Competitors",
-   "publishedAt": "2026-11-29T08:28:02.000Z",
+   "publishedAt": "2026-11-30T11:13:02.000Z",
    "keepDays": 21,
    "country": null
   },
   {
-   "title": "The best-rated villages on the Wirral according to TripAdvisor reviews",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3ZGOUZUZEc5NHF5MThzVkJNR2pLU1ZxMU4tcWgtUGZNSDZ3a3QyajdIOVliQkpVdFVlR1lLd3NkY3NLM2tFemM4UU5wVGR6OUVVVXgxcVJkUTF1X19zSkREVnJ1ZEtudEd2RTVpc0dVWF9EZ2VDSTdZZlRXRXNaeElGN0JGSm9DTFZNRmMxU2hIRDFxOW45YjFSSVpNdHB5QlE?oc=5",
-   "source": "Wirral Globe",
+   "title": "Tripadvisor adopts poison pill amid strategic review By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlNxMFlOX0tmYkYzZDNMQl92Q3F1OS1VbkhwSlBmVDFPVEFLYlNMdjE1a04wdW51WEFEU1BVOVFGaDY0Y2RSZm1QOE85cUw5ZFFXd3dtOTlXNk1pYlNTbkhaV3FETTVFaG14dWdzU1dtMzI0dXcyaVpQOXZKYXJmMzZvdWllU2Y3aWRXSVd0MXY5WjFJRDFJM2p4UndWc05HZG5nNzV3NmNTTGh6ckZ6ZnBpQQ?oc=5",
+   "source": "Investing.com Canada",
    "category": "Competitors",
-   "publishedAt": "2026-11-29T06:00:00.000Z",
+   "publishedAt": "2026-11-30T11:12:41.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Musealia sheds new light on Biltmore Estate's historic Titanic connection",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hTFoydUdndkY5aFZtSFlEaTBGWWlmLUp5bXlCZ0pHUmNfSGRUUHBvVUphOG9Pc2VDS1JpR1ZlRHo5Z0VmZXZIbUxkNWN6T2dwczZZNGtnWXZpOXl6QkltWU8zdGd1N3FRanFDcUI5VmhIdlE?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T11:10:45.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Tripadvisor's Selloff Has Created A Clear Opportunity (NASDAQ:TRIP)",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObmNhX2M2ODRsaHFFS1V0VER0dGloUVVHbVpHcHlvUVNJa3JsTmxWQXhtNVljNzhYSVZ4dFdpMUMwZDBGRzdwUkFmRmRYSmQ3VHRzT3JWMGtncTJQN0JuN3E4eU9UUTlRUktqZ0I0TUJXUHlsTk4tR2NodnpnRGh5OVBUMWR4MENjLWRnWjFYdWpLYzBwSkVGZzNtQ2hyRTIteGVIbHNHYUZ2c3dyU0s3cVYwQm40U1BFZXY3X2V5VVdvaXM?oc=5",
+   "source": "Seeking Alpha",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T11:07:25.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Tripadvisor adopts stockholder rights plan expiring in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVg0VlpXd0tDTUFrT0tHVFRScF9oQWtHZU1FMFBaNTI3cWlGckFpQUpHTU45aEFyblFmeThDb1I5cWRXdzJsSU4xNFgzUW5meW5IQVpwTGhmUHJWeXZfdDdzOGRELVJyY3JfOVU1NE41Y3VjWnd0WlAxVW5iSjVtQUctY1EwTkloQml3NTdmMzYxTUhKRC1ZclRxNjI1SmhHbVIxQmNVTzFkblMzeTdzamlpRi1ZSmlZTGc?oc=5",
+   "source": "StreetInsider",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T11:03:02.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Expedia’s Biggest Buying Spree Since 2015 Looks Nothing Like the Last One",
+   "link": "https://skift.com/2026/11/30/expedias-biggest-buying-spree-since-2015-looks-nothing-like-the-last-one/",
+   "source": "Skift",
+   "category": "Industry reads",
+   "publishedAt": "2026-11-30T11:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "ZentrumHub adds custom development through Techspian acquisition",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXRCczJVVGNXbDhHTWJUeGk3b2pNc0p2WjV1Y1Q5QUt3SlVkdDZYRXJITlRFZzdlRlFHeWN6d0wtWVFQcTJTVFlYc29GOG1jN3BqWjRSTjhBVElZVkVOd0d5SnNSdnhoNkdqVld5aFppVldJOGpRaVhXYUJuSENYTE5RWTJ3OWxFV1RKcW9pa2pWOUtIbTh6RFdWdEpLR2trRU8xYjZEVkJOWlk?oc=5",
+   "source": "PhocusWire",
+   "category": "Industry reads",
+   "publishedAt": "2026-11-30T10:48:30.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Louis Clarke",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85QzhXMjdlOW5kbURmdzliODUzaHFUSDBrcFlMeXNldTgxNFdQSmxKazAzb3JSV2FLaGNQcFMtb1RaOEpIUUk5SGFnWURrQ2tRbVhn?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T10:25:48.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "The guest is the star. Mostly.",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VQ3J5TU9vVlpOdnJsQW9QQ0ZoOGdmbk50aUFjMGZhd2s0LVNuYjVCQmhOemFKQWdDa2h2N3JQckR5d3g1VlRwTXFaWXhwWFBuZ1JMTmxB?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T10:20:37.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Trivium Interactive delivers project for National Conservation Legacy Center",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QQnhYRjZwR0tCLWZoN3IxcnZWZHA0NlpJTjVjUmtUZkdRYW5TemxVWWszVXJLdFJ2b2gwVjd5SkY3TlV2R2w5YWFHNUN2MXNZYlljNjFpUE04TzlUZk9VUWg1dldaY2hpSVFtOG5jX3p0Z0U?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T09:50:31.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "TetraVP delivers AV infrastructure for British Arena, Sunderland",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDlFWm4tbzM5Q2diY1haTEk5T2FSZzJ0UzJDazhHTlhiRXdXQmdVN2w0bGFxSHhkX1hJQWZPLW95UEJwbzRrUFBZclBQamp4cTF3MzFHRW1JeDBoSE9ieDg4S3lNNEdUX2NRdVg3UEt5cmQ2OVBsSjRPY1V1U21RWDNOY3g0THNWTjhlaW4wemE3NVI0dW5NdVViZzYtR2lxTTZ4VTlrdFdRUXBt?oc=5",
+   "source": "Inavate Magazine",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T09:47:09.000Z",
+   "keepDays": 21,
+   "country": "UK"
+  },
+  {
+   "title": "Pune’s Global Travel Tech Company ZentrumHub Acquires Techspian",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDFMWjhJSHZvOTZkd2NsRm0tMXZTWjhDNzZuc200U1lKLVdULWZlemlLMUlXTi1SNkRUU1RLTzlER3pqc1Q2aE8tdDB4eU54a2FPUU5iTFpZZW1mV0xZQmk1VUo2aGtMNjhkTFJpX19NYVcwbVNrTFpNZm9JVmFJZXlqWFJEYTByVnFiYmZKT0hLVk41SzB3ZU11MEtVWmE0bEladE1yRQ?oc=5",
+   "source": "Startup Pedia",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-30T09:30:37.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "Pinterest pushes beyond travel inspiration into the lower funnel",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVpJTmxTQkxleEI4WEx2WjJnbEtJSDlGVk0ySFdzeG1mMkFwa1VOWmFDYjZVQTRQNF9TQU5SZ25sYkVJWWhQTDhyM084Z1hIS0x0eEI1VWhicUpaOGdSV1ZWdTUwc2didHFYck9aU2ZTOHdoc05FTUtsMHkyRWxIdHE5cUVLZnN5dDNocF9KNzN1OU9Cc0JkNVgwUzVuSUN2ajhXdk85MHZmOXF3aUE?oc=5",
+   "source": "PhocusWire",
+   "category": "Industry reads",
+   "publishedAt": "2026-11-30T08:03:30.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "TUI stock at EUR 6.88, up 0.58% before Xetra",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW96cGhiRF95aTg1NHJwcnJ1bDJ6T1VuZFczeFFVMXE4QnZuZkV5WHA5SExrOTFhNkRfT2NlakZhZXdjNVRTS3NJSXMyNndXdjdEZXVySGNPdC1XWkxmc19Td2s4X1NTb213V1JkNS00MmlDM2IyUXIzeWdQemxieWxHSzN2Sm1uRkNDRG9DSjJvX2FtOHdfVWUtMnNTTy1MMFE?oc=5",
+   "source": "ad-hoc-news.de",
+   "category": "Experiences economy",
+   "publishedAt": "2026-11-30T07:21:36.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Showroom B2B: Bridging the Manufacturing-Retail Divide in Indian Apparel",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2NONVJmeUFnMlNOLVM1aUs2WjNvSzFzNU9sYllyRldNNjB3YW9SRXpFcmc0TXhLZWM3cWtxelprZzcxVjNoVmdHcUFya3FSQ3Z6Vmd1ZVRJMlJZbDVCQURpbzJROGlhSndWQVNkVHFLUVFMRlBUNDZNb0hCRlFPcWVBNUVtTTFnUnJQVUE2TTR4Q2l2Znh0RHJoYTdKR1IwMXZpeGt5ZzZQT1d5X0owb2dwZ08xcnBKTXc?oc=5",
+   "source": "Indian Startup Times",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-30T07:20:40.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "See your favourite West End shows for less this Black Friday 2026",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkhrc1BoeEdFNmxxSWtCSnBvdDBPYzJQZHdKdXh0cjA4R0JBRWRMUU9QUnllcnpHbWYtM3RfekNZSFhIQTRfb0pCNUJJdlJONFd5dGhuV0dYckdpRmFvS0ZKVkV0enNiRlV1UU92c3B2eXU3SlRjZGMzSnZsRF9DU3pLYkRaWFI4Y0NXYXV5TWJkSmxCbGlVSzVJX0JFRTJ1?oc=5",
+   "source": "London Evening Standard",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T07:15:37.000Z",
+   "keepDays": 30,
+   "country": "UK"
+  },
+  {
+   "title": "Startup Stage: Viewlocked wants to connect local tourism operators with travelers worldwide",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45bmVOdkdxSTRLVHlhZ2hMOU94Q0xVUnlTa0lWMzFKNEkwRXpCQUhYeUxKUTl6X2E4WHdBdDRSM205b3BINmFKNmNkR3lQZHhXZ0I1clAyYlIyQ1BZakhnUmpKTFhhRTB4QUt2dlZaTnNEamNWVW9peVJmRQ?oc=5",
+   "source": "PhocusWire",
+   "category": "Experiences economy",
+   "publishedAt": "2026-11-30T07:09:45.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "ZentrumHub Acquires Techspian to Strengthen Its AI and Automation Capabilities in Travel Technology",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0pxcWtBTkgtTzFWYldLZnpscDlZTC1raWpKU0pzb3pnZzFBSnM3d1RKU19CQUxMcU5IaHh0bnFlVXFlZDJqTmRCOGg5QWdDNmloZ25ZeGRraU12Nlo2R2owcEQ4Vk5wVm5qNGViVW5qVml3cXNOS2FuQVUwenU2TEh0ZVVNQTlsTkR3OUhnUGRtQlF2aXJqLVRmaGdqOHRrWEgybVR0d29KT2RTVGtWd0N6YlMxQ3BaSTAzS3RLTWM1c2p6SW56WXdkYjdRcU81bkZlQm8ydw?oc=5",
+   "source": "Indian Startup Times",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-30T07:09:03.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Marriott Tests Outdoor Collection With Eight Rare India Hotels",
+   "link": "https://skift.com/2026/11/30/marriott-tests-outdoor-collection-with-eight-rare-india-hotels/",
+   "source": "Skift",
+   "category": "Industry reads",
+   "publishedAt": "2026-11-30T06:30:00.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "Ixigo co-CEO on AI reinvention and what's next for growth",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjZzYXl5MTFTM3VsNXMtMTBVdTk1WFRMMFNjeTRRYm5WclRVbWw4QnFiWk5XTTcydlFvQmE2TmNNaTZaMFlRbGNoaHFKNFVIUjlBZkdMemlNd0kyZi16SzJvZFNJQk13alBuWC10MXBCeWl5bEl5dDVtRHB1S0ZVdnhkNmViUzFCRllFSlN6U2FfWV9N?oc=5",
+   "source": "PhocusWire",
+   "category": "Industry reads",
+   "publishedAt": "2026-11-30T06:04:54.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "TUI Puts Its Smile to Work as Brand Overhaul Runs Parallel With 2027 Product Push",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNem5SVl9Zd1VOTHg3aUg4eVZXRnpIQmNfR3RVcnZJWmZlVzdoNUhueV9lRzBUUkpmeHBBZmRlOG1RMnZ3SzVBMEFSMTdUckxaeXBZMjAwczBlOEtBZzQtUmExRzdlV29KSDk0RFZXNUp5VkNyWHcxZFZvUlNIeVI1Rjl4UjNBNlhwMFgwV2hwc3kwY1dNNEN4TTU5cFdSWk40XzJidDJGUmFEN0I3U2RqRktOdGtkdFdKQ0dhOUU2ZWhSMHlQb2FvQ2czbDNYVDV4UjVfWTl1Mnlpdmxmd1Ftc0t0cG1sU2RF?oc=5",
+   "source": "ad-hoc-news.de",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T06:03:27.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "'The Netflix of live experiences': Fever pulls back the curtain on the challenges of putting on a great show",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zWFlobGhnejFJRDZobnRqYlF3VTBrSGNKclMzOVRrbWszcjVsZ3BxeGFhX1pOeXNWNkdwX2VaYkd3UnhOREtlT1UwZzl5SHNCNDJ2cXBXOG5NcEh1T09EMU5CbGJ6emlmUmU3cTBfMEFmdG9WU2pFaVBER0RTVk0?oc=5",
+   "source": "SmartCompany",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T06:02:54.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Bismil Ki Mehfil Draws 3,000 Fans in Hyderabad",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3BVVlFBSW1aWTIxTHBOTHR0UDJZbE80cGNrNzhOVGRDUUl4ZFU2N2YxUmdwZUFSUVFSMmJrQ1FySXVCYzhlcnhrTUFmcUxmeUxRZG9zWFVodVctb2pKRzJGZUZWZG14OHdmaHFvUFBCQlFpbUR0WGhGMkZmZ1dxRG00UWFEeV9nSTNnVGR2Sm9vYWpQb2xPRA?oc=5",
+   "source": "Passionate In Marketing",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T05:38:10.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "Beach Boys Co-Founder Mike Love Dead at 85",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm1Pb2NLVm9qV2FONU5GYVB2UTI3ZWNrNlUxY1FhZnB2b1RTMlBSWGNIQlpqcWgxU0NvUzZKYlc1QUJTWmhLVmJfc2pXb25yNzh4ek1DLTJxa1VFOTlsWkRoQ2JLUlRudm03bkZBSXc4a2pSTHFlcXJlZ2wxUXRUT1BldTVyR2R6RHhMb0pKcEg?oc=5",
+   "source": "Digital Music News",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T05:32:38.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "ZentrumHub Acquires Techspian",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3hxU0lWRkNseExmWWc4dk84eFRqeUxqMHNxUzhMNTZYZUJ1ZnprekhPaWhrQ1J4NERUczNaSWNUbEdMYzRWWnlHSHMtWE1Ncl8waVlDU3FLZUUtRlAzYTIzYkE3Y083eWg3dThNdFU3TjI2Mi1yXzIwYkVJMUptY0xZcFlsOVVRcmZjRUppMUgwUE11NjFBSg?oc=5",
+   "source": "Yahoo Finance",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-30T04:30:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Clement Wong - Co-founder and Former CEO, BeMyGuest",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FX3lKUHNsd2R2ODNIMFhrSncxYmxrNmxNREdHaVEtdWFBQmhmYVpnaEpiOFJyU0pmeElTb09MamZuUTFSckFF?oc=5",
+   "source": "yespress.io",
+   "category": "Experiences economy",
+   "publishedAt": "2026-11-30T03:31:16.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "MakeMyTrip Fined Rs 8 Lakh for Failing to Notify Travellers About Cancelled Flight",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVk1VbDBnRml3dUlNMF94THNPN1hkdUl3V3BQSGxfdzU0X08wZFhORmVwWXZoMG9WbnM3RWhTVC1KUVZ6TzRuamxlTEdPeWJLdWlBblNvSGJwbDdYSHJnWFBhUEs5WEFGTnNnS2xST1JoNHBCWmtGOGgxeVNrQTVGTkpHanBEVVNXaXJnZVNyZUtENEdsSDVwS1hCN3lKLU5DNW9OcUhlOHlHUUFQYnpJM0Y1RjZERG03ckl3ZXJvRGZTSTFiVXpYUmR5R3lqTUJCcXpn?oc=5",
+   "source": "Deshabhimani",
+   "category": "India travel",
+   "publishedAt": "2026-11-30T03:20:26.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "ZentrumHub Acquires AI Agent Firm Techspian",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclphT0JJR1VmT2tnbTk1ZG1VVHFpSFhtVE15d3plN2tLM3ZRRmg4QjA2OTZLOUhUTkE0Q3A1dWx6THEweUlHNWlPa0pZUDVPRGpwRGlqR1gxRGh5ODQ5ZjVXdzNjVTRvUkI5a3pwaFVuXzJuLU5heWV2U2lrY2dWeV9vNzQ4VVpXYlA2anV3?oc=5",
+   "source": "Wisevoter",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-30T03:09:33.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "TUI's Brand Makeover Meets Capacity Bet as December Results Loom",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ3hwMDVjd0VyQklRbDB6eFhoclZCc0otUjQybFI4WVlLbXRaZGlyMFlpbUxja3hCZzFSOWV0Rzl1eEMycnZaa1g0LUV5RWowbzRnbWJVSDVESVZHcFRGSm1DZWozcC1Ja1lzd0JQY1E2OXRBWUpoX1hiMnZFaF80RFVXb2Q4WkJUa0w5OHIwc0ItMF9OVjRTUDNKWkJmSUNaQUFBVnpVSUZUcEZUR1RXZlNUQUNJdDNEX0FyZkR1OElvcE5wQ0MwREhMbDA3WmJTemc?oc=5",
+   "source": "ad-hoc-news.de",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T03:02:58.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "TripAdvisor reveals the top five best architectural landmarks in Ayrshire",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZk9BTWZTdmw0cTB5X3JFZi1hTXB4Vm1Gd2V4OFFzN2FpWDEzNkl2bWZUWjlsa1ZsajhCZG1idlJRWVJfY3pmZ21MSnhHMTNMaE1wMDdYOTZBT0FBWDkxbUMtbFlPZENYZTY5OEJkZ1NaQlBLb3NXVGFSN201aEFCS2xqb2hPUWR5UnVxelJLcV9kdXpqMC1pS1dtZmVZd2FndkRDRS01aw?oc=5",
+   "source": "Cumnock Chronicle",
+   "category": "Competitors",
+   "publishedAt": "2026-11-30T02:23:31.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Australian Rock Sensations Powderfinger Ready To Rev Up The bp Adelaide Grand Final",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0hDa1FJSmhSR21YQ1hZaWlRY0NwOXp1TjVTMTEyN1BrRW9KYk51aUYwOTFmT1NTSFh4NlBQMGh3Y2xJbUMxWTJIZFNXZE5jU0ZkZzhadlY5a0JoTEFwQjJqQmxiSy1aOS15NzliQWNHbDIyVlM3ZDRobGhMNnNubGZ1Qjc0cThLbVYzdW9peXpCWXBCaGd0cXhBN29zTnExZjRseXhzZmpOTXc2dEZVNW1fVi1CaE50N3JUME5XY3BudkFtekwtRllRVm4?oc=5",
+   "source": "Ticketmaster",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T00:41:59.000Z",
+   "keepDays": 21,
+   "country": "Australia"
+  },
+  {
+   "title": "Sharry Mann kicks off That Era Tour 2026 with a grand Chandigarh concert, draws 10,000 fans",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTURmemhXTEM4UmhMTFlzQXBmMHFzV1ZHSzNXOUZtSGZxcUN5cEJZMDRjOFVIbHoybWk0YU1iSjBXWUo3ZmktSFR4MkpOZHJZWVFwemlvLUlJX29xbHFIZzhfbElDajVHMUJkYVZaaG5Bcm9WNG9vcERIOWxpLTE3WDYwZ0RzMHZEY0FCeFBBNngwLVdVc2hYbFdsdXF6ck5zQVdTcGdRSEh1VEd5MW5NeXY2Q0FqSzJxZ1N1YXA4a19RVjlUTDNoMTViZllJTHlmTUNySlg1S0jSAdgBQVVfeXFMTk1EZnpoV0xDOFJoTExZc0FwZjBxc1dWR0szVzlGbUhmcXFDeXBCWTA0YzhVSGx6Mm1pNGFNYkowV1lKN2ZpLUhUeDJKTmRyWVlRcHppby1JSV9vcWxxSGc4X2xJQ2o1RzFCZGFWWmhuQXJvVjRvb3BESDlsaS0xN1g2MGdEczB2RGNBQnhQQTZ4MC1XVXNoWGxXbHVxenJOc0FXU3BnUUhIdVRHeTFuTXl2NkNBaksycWdTdWFwOGtfUVY5VEwzaDE1YmZZSUx5Zk1DckpYNUtI?oc=5",
+   "source": "The Tribune",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-30T00:40:05.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Lord of the Rings by candlelight in Plymouth left me in tears",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkxtQzhKaHVOdnpUTGRNQWhuR2doempZZzJCWUs4SWhOQXVxaVBhYXF2dERJX2NtandFNmw1SFp4a2dzT2t1UllJLTRkdUVmeHI3Qm5IT2hXNWo4OG1yM0l4N0V5RG5TR2tpeFVtMlIzV0hpWmN2OUs2MWZiMlV3TnJRYlF0RWtPRlBxNDRaUzBUdVNkYWExaXdWYXVYRVZ60gGgAUFVX3lxTE5WTG1DOEpodU52elRMZE1BaG5HZ2h6allnMkJZSzhJaE5BdXFpUGFhcXZ0RElfY21qd0U2bDVIWnhrZ3NPa3VSWUktNGR1RWZ4cjdCbkhPaFc1ajg4bXIzSXg3RXlEblNHa2l4VW0yUjNXSGlaY3Y5SzYxZmIyVXdOclFiUXRFa09GUHE0NFpTMFR1U2RhYTFpd1ZhdVhFVno?oc=5",
+   "source": "The Herald",
+   "category": "Competitors",
+   "publishedAt": "2026-11-29T16:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Chester's top five Indian restaurants according to Tripadvisor diners",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkJDd2lZZXQ2SFNXMGNNMU1OSHVPVk5neVk3c3doUEZJTXpGemsxN2xmUkhqcVJ3dHN3WXl5NzgzWnJjNUdpd3RxVkFSZnN3eTRaSWU2R1JhbFFwaTlEVW1tdUxONGZkcGFPS3pJRXZyTmQ2dExIenNRcG5NdGxERE1mVk5iWmpnc0Utd0NjZExPSHdpbXJZM2RQRWJLcWM?oc=5",
+   "source": "Chester Standard",
+   "category": "Competitors",
+   "publishedAt": "2026-11-29T15:56:04.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "BookMyShow's Integrated Entertainment Discovery and Ticketing Platform",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTRfdl9FVm9RTmMzaXBUSmVkeWFHQ1l4bnVHdC1teHkxdS15M2FLeFh3OWRicG1yLW9HT25ZQzMzWTFHYVBLb3ZjQkxfWkNPelR3NjlLODItNnVOQ1dtV3YwYWdKN3UyZHVKekUzYUNVd2Jfc1RjZW5xVHVrLTRRbjdPVVkxdXU4blIycjhLRnhRRG5aOXdOMFJmUk5vRVBsMUs4?oc=5",
+   "source": "MarkHub24",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-29T14:22:45.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "7 of the best-rated Indian restaurants in Northwich according to Tripadvisor",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQW9KSXV0MWpBMHZGeXJOZndGUmFzY09WUXhJWHFXMnNfbm5TQ211QzdPTHJScHJPRWFpVTZWNW1qelhUVXN5R2dURDVHY0lsYnB0VEE2MmhLY2FuUWFfcFdOOWVNZEN0ZDBhZVAxOVVaZ1RTZF9acUFVb1NEenJZZDNZOTVhcFUzLWJhaWZZblV1aTVaZThqMmJoTW5lS05tRVBfcTlyTng?oc=5",
+   "source": "Northwich Guardian",
+   "category": "Competitors",
+   "publishedAt": "2026-11-29T12:00:00.000Z",
+   "keepDays": 21,
+   "country": "India"
+  },
+  {
+   "title": "15 Blackpool pubs and bars with top ratings according to TripAdvisor from Washington to Scruffy Murphys",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZklTSmZxMTRKai15cTZEM0ZNc3FYbWtDRE5qb2dGOXctcG5FelBNWUJZU3ZwU2o1TGkxVjlhWFktOG9PbDEyTkg1RG9PaVFrN3ZhS3g2cEZqRHB1LXNJUjhtOFJQWTNkeFVsalNyeFJQbm1ZdzBGVVdJUXZENTBrdGZMRE1FZkE0Rm92LVRXWlpwS0dGTVlTMENsVkFqSmxQeDZnR3RfTzN5LWhFcFFnYUpGaXlZMmVrQVUzSjVhY0ZqaGt2dWduMGxLYjliTVJ2NV9uaE04QW1PT1kwWVZjSmZWTk5fdw?oc=5",
+   "source": "Blackpool Gazette",
+   "category": "Competitors",
+   "publishedAt": "2026-11-29T12:00:00.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -134,9 +458,18 @@
    "country": null
   },
   {
+   "title": "The best-rated villages on the Wirral according to TripAdvisor reviews",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNk8tSmhMeTFoSU1HeTNvWUZ3UmM3MDd3Zi1XdFFlalNyT2RKbkRVZERXY0ZGYUhGNkdoU3dpbmNLUXVMblFxTlZLdzN5RlpFd2Vtc3FvamRXV2tiUzdnWUoyYlZVLUh1VnQzckZnb1Q1OWVNbVBFNWZIcnN0ZWpzdmVzUExMYjhHcmlHNnNKOGpCRlNJaWY5ckdUeGlDeE1DRXRJbWxxaw?oc=5",
+   "source": "Chester Standard",
+   "category": "Competitors",
+   "publishedAt": "2026-11-29T06:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Tripadvisor's top breakfast spots in Chester, from full English to poached eggs",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW5MREdWZElKVWVhbWtZV1Ixd1doanlRLUJYM2xUbFh2SWpQOFc0azhCVGgwN01QZ1U5c3pJQ3lZR01fWWVjTFVEWVhFR19UUXZGdmlJVFNILWlhMGNCWUEwMkEwY2R5V19VMmJaRjlaU2ZvakZ3eGNETDd0bXdQWEVKOG4wOFJHcW1yZWVLRFRlNDdSUXh0MXBZYzI?oc=5",
-   "source": "The Leader Wrexham",
+   "source": "Wrexham and Flintshire News, Sport, Events | The Leader",
    "category": "Competitors",
    "publishedAt": "2026-11-29T05:51:00.000Z",
    "keepDays": 21,
@@ -145,7 +478,7 @@
   {
    "title": "The 10 highest-rated breakfast spots in Wrexham and Flintshire on Tripadvisor",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2tLQk1HMkI3ZjVKekhHZVpFc0NjZWZDY1BOakQwNXg5NzN5a3ltS3p2VC1tM0o0NlFuU2t4UEp6aEtMcEcta0pBRWdvYlJzMFBLN2QzYzQyRnRmMXdJR2VvandKTVIxUHd3WHpVOTVOUmwzX3ZpNGphLVFzUlJ1WnpWZ2pDZUJsXzBGZzlKN3hwYXd4TExaZQ?oc=5",
-   "source": "The Leader Wrexham",
+   "source": "Wrexham and Flintshire News, Sport, Events | The Leader",
    "category": "Competitors",
    "publishedAt": "2026-11-29T05:30:00.000Z",
    "keepDays": 21,
@@ -179,15 +512,6 @@
    "country": null
   },
   {
-   "title": "SAAS SOLUTIONS REPORTS 15.7% H1 GROWTH, EXPANDS AI-LED TRAVEL TECH",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTNsdzFlZkdUVjNSQ2gzX0N3a29hLUJKYmd1VkNXMTRxbktYa3dHRTZYRGs5YlBZdTFaNkZKU1hQbnNlbjB5cDdoNmNvclV6X2EtclplcWNNSmxBalFTc2MxTF93YTNkQlRjamw1NlJ3Z1JtT2NpbjlsY1UwVFctaGNPUWhacDJxczRmWTgtbXFJdUxPMmhNVW1QWi1JaTl6enAtd25GREtDWktfRjNXUFZXaG83eXZnbC1PM2dGMjBmSGta?oc=5",
-   "source": "Magzter",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-29T02:08:35.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
    "title": "Prince Estate Drops '3121' Las Vegas Live Album Ahead of Concert Film",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVdCam5xYTlUMDVWTDhHY2VUaUYzNVJNdHVJaDVER21ZQTJMVW8xWHdQQzdFNG0tZXBJU1JkN3lfN2xuOTM2bkZJaXNzVTB3MEhUeEcxNFQ5bFo2SUlpWTN3bTFDU2MxeUowS0ZKenQybnRVQ3UxbHNNYmZLbVpWTTZUWkQxWEFyS3pFUU5yWVplV2pUeVhLbW8tSUR6dkM3Y0VwME5pTGlJQm01NUJkLUN5VjlXVlV6TEpSb1ROY2FqVjA?oc=5",
    "source": "NewsBreak: Local News & Alerts",
@@ -195,6 +519,42 @@
    "publishedAt": "2026-11-28T23:14:50.000Z",
    "keepDays": 21,
    "country": "USA"
+  },
+  {
+   "title": "Convert 1 AXS (Axie Infinity) to USD (United States Dollar)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HQlhWTHVKZWFlQ1ByeHN3ck1ubS03SGFrNmVjbTJzcmhJX29vSWU4cktGQ1hTWHktdF9tcGpXQ2J1NVF0cTNrUHdld245TkZTWnFmV2l1Yw?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T22:47:13.000Z",
+   "keepDays": 21,
+   "country": "USA"
+  },
+  {
+   "title": "Team Highlights: Varsity Boys Basketball Carmel Catholic High School vs. Saint Viator High School - Saint Viator",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4OEVaWDFVOVFxUHVqUjdfWm9iam9ObTU0OHN2VW52X044Y2pnOTkzLXNWV05KeENrYXBnZVNzOG9seUZuY1A3M3VhT3BqR0xHeWlFeEtXUXNlYWRCTGE1RDZB?oc=5",
+   "source": "NFHS Network",
+   "category": "Competitors",
+   "publishedAt": "2026-11-28T20:30:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Saas solutions reports 15.7% H1 growth, expands AI-led travel tech",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1I1cmppbnl2a2J0bGl3aHVGbVBIeGo4UVNCSXF6dVNWNVd5LTNHU092U240TmJrdm1BTTg4eEd5cUhJV2Q5dWtXTGlfb1JKUVlRN2YxOWlIakw2Wi1MTkdXYnQ3dEpBX2hwczEtMlNCQlR6dzIwSkhsUmsyZXJtaDNpNDJ2a2ZmVF9KUkRiMDJhUTFoWDJkTzRic2dpMFFWS1BsemUwRWRPUjcxa0U1UNIBtgFBVV95cUxNQ3UyaUwtOG91M0FPaF9MWk5vRUdXT0V5MExOeUVLRlJUd3FTaWkza3kxa1VfdUVzb0dmVFE3ZG9ETkVZcEVIdEJBaHFCRjNmVkN3VnF2cVRTZEJOT3FlMHJVQS11NHZTWTBiam8xZEtuX3VyVXJZQ1lOeUw1OXVXNFJNXzZBdEdCeDNyNHVoT1RESXhxZ2lPOVQyWnlpT2lFZnBLV09xLVhORzVUc1Z0ZjFtcTQ1Zw?oc=5",
+   "source": "The Sunday Guardian",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-28T20:08:27.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Music Giants Deliver Strong Q3 Results as Streaming and Live Entertainment Surge",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZi0xWWFoOTBSd0plcWlpWUlLWTQ0MmNuTGk5NXVTMWhiRk5KX2FJSzlfejN4ZVl2eWMyQ01PTXVtRWhFR01ZeEt0U2lURmtkMzNsdDluZEhucmJMRTBLS1l6NERIRlNOdGhKbjN4WGpSWjlCRmZnbVgtc21lVFdWX2FXNkF2TzZuVnc0SzlwRHlKcUZDVzRKXw?oc=5",
+   "source": "The Hype Magazine",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T19:27:06.000Z",
+   "keepDays": 21,
+   "country": null
   },
   {
    "title": "Tripadvisor, Inc. (TRIP) Stock Price, News, Quote & History",
@@ -211,6 +571,15 @@
    "source": "Yahoo Finance",
    "category": "Competitors",
    "publishedAt": "2026-11-28T19:07:24.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "AEG Global Partnerships And AXS Announce Stephanie Streeter As VP, Partnership Sales",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxIU1hRTUgxeVJvcFNKN0MzaXVaTHZUZHlRMVVLSEgtY0RGVG5yYlM3ZVlxbVhRbXRua1pMVmJjbzZFbmZwTEdBQUpuS29OR2J5bkNnSTIySW5oTFJwel9oalE2WU1MaThsY25JcWNtQi0yS2phR2ZULWJ5RENJcTZQTkRUUF9UVWJvYm45RmgxVHBMS3V4Q0VZVmY3eFNsMUltQWdROW1OUzdwZTlFVS1HaGtBaFdvWFpmVDROa24?oc=5",
+   "source": "CelebrityAccess",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T17:24:37.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -251,6 +620,15 @@
    "country": null
   },
   {
+   "title": "Did Earnings Beat Just Shift AXIS Capital Holdings' (AXS) Investment Narrative?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLW1IRGRzclBTdVZZa3dvVGVNTXVJOERWc1Z1U3FaX0p6SjFpU0JidWJ0Y1FVenZWdmdWTFVYT0hTNDFXUnpKVkNUa2VObVAyYmx6R1R2RGhGNGtnYTg5REpkQm5FaEdSQmdoR2tpZk9DSlliOHdWNHFYSUVGVWJRZEV4RDllcVdQbXktSkN2NE55dVVxU0JLWg?oc=5",
+   "source": "Yahoo Finance",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T13:09:42.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "In 2000, Deep Kalra left behind a career in banking to launch MakeMyTrip—betting on online travel when Indian e-commerce was still in its infancy. By pivoting early to capture the NRI market from the US, he turned a dot-com startup into an internet powerhous",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDEyX1NndlY0WFUzYldibEFuWFFDMnhMLUdWTE9vQ2IwcVcxQ0dhandnSzJkRS1pV0NxMmwtanRfSGMwQTNmTm5GdzlSdml5X1htXzR4MTg3dDJ2eF90dmxLVEFGbnlTUFRQcVdIOFlXR1FmNGQzLTRzN0hpNk96QzI3Rm5ua1p0Ym81SDVESWNfX3hHUTk2ZExDb0ItQjRybHpab2dhOUU1dw?oc=5",
    "source": "LinkedIn",
@@ -258,6 +636,15 @@
    "publishedAt": "2026-11-28T13:08:05.000Z",
    "keepDays": 21,
    "country": "USA"
+  },
+  {
+   "title": "TUI Ties Hotel Brands Closer to Its Sales Machine as Swiss Unit Lifts Summer 2027 Capacity",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOWtNcFRqTmtwTnJlblN4azRrekQ5ZnJuS19FT05nODFwVlRJYTVOVnNueVQzVXlEWmk4Wm00RGxwMnZUdzVtNUNESXhCcUpWNXdPMmxRQnlQM2pNLURlRWNnOWlSWjl1SmtkT1pSY3dvYTlRcWVJb05VNFB6dC1KQk5VbTNMZjJYT1pJTUprVGt3ZVJNRWdVTVAzcU1MdWJMM216SkVPRlQzQ1ZURlBRX3poQ3lLblIzWHJGVGV3a1dGQ1gtZDVIM3VpZzZmTE9HWjNTR1dnVU9ZVDUxNjdYZmxrWE1uZThEcWV6RVRSRkZFd2k0?oc=5",
+   "source": "ad-hoc-news.de",
+   "category": "Competitors",
+   "publishedAt": "2026-11-28T13:04:34.000Z",
+   "keepDays": 21,
+   "country": null
   },
   {
    "title": "The harbourside restaurant serving some of Northumberland’s freshest seafood",
@@ -296,6 +683,24 @@
    "country": null
   },
   {
+   "title": "Convert 1 AXS (Axie Infinity) to RON (Romanian Leu)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTekJWUGVlR1RLNklYUGpYcUs0WWVSdjRyT3pmZGNtQTRqMU5XeFhlalg5eDRER182U2RPOFlaaGlsdlM3NVZuV0tHcTJHOHltZUFRRzY4cw?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T08:20:38.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "New Year’s Eve in Nashville 2026-2027",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDV2ZUTmkyV2pfeWN0RTMxVFdBRzdRNXM2MVZWVUw5ZGNONGpDRlFicTdpSkcyZU5ESk5WcU5HeFJ2dXhQZjhIUERJVlhzOEkxT2YwRDFwZVYxVkNCUkR2VGVQclItZw?oc=5",
+   "source": "Nashville Guru",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T08:00:00.000Z",
+   "keepDays": 21,
+   "country": "USA"
+  },
+  {
    "title": "Kodong Klan, Keteh Collective Set to Light Up Nairobi at All Hands On Deck Concert",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY3FsRFJqWFh6cmRrdElmOVR5aGlNamNGWXFaQWlBa0NMeWNnMTNxZ29hWlhIVFExSEpENS1wUkdjdE52THBONEtJa242ODg1ZjlHbXYyaHROdnFsNWVvaG9LcUVxQnV1TDFUNXBQek8yLVprMVNHU3g2bmlrUWxLODkxNTVvdm1acTdxUEpMY0l1OUhwS05GaGY1UkdielhyWEZ3VjRLd0N0NkpuN1kzYlh5S25KYkFBZHhJRThoWWNBTEU5VUFjR2dxMA?oc=5",
    "source": "Mpasho",
@@ -306,12 +711,21 @@
   },
   {
    "title": "2 Lake District hotels with 'well-deserved' status among UK's best for walkers",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSS1NM1FRME5TejFEYzdUUWxiamRjN1lRR3NRR3JiLUFMOG9QNEVGRmM1ZUlRZHBKUmZNbVk0S0hURUQ1UU5BRnpiT2xycjlkYlhZWVhpUDVRRVRwNTl5ZHR0LWw2dDZDZktjc0YwSW5BaFFfUTFDNzBsU2RTb3B1SHREdVlERFhEQjhrR1dIRWxxYkZMTjhWdmZjZERWdGdzS2RyT0JFRQ?oc=5",
-   "source": "Westmorland Gazette",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzJwYlN6OWN3aS12MjZYbzUzSndTS1QxMVRJTHpQVjBNZmxTcXBDZ1VNenE4bnhaelRhSVg1Nm5LeHRzLVVPeXZ6TnU2bFh1aEZqVnpMMy1yVGd0aVNtaG9mSjJOR0U0TzRObjFMNVFQamk5SkdFYTI5OXlJUGJJczAyR3I4RVZwZTVPb19yWnF0SXJY?oc=5",
+   "source": "NW Mail",
    "category": "Competitors",
    "publishedAt": "2026-11-28T06:59:00.000Z",
    "keepDays": 21,
    "country": "UK"
+  },
+  {
+   "title": "Convert 100 NOK (Norwegian Kroner) to AXS (Axie Infinity)",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2am5VdkR5am9TWEVmSWhhWlNhWjJPNTd5ZkhYVVlTVm5xWG1ZMWV0U3B5eHc3SGZKU0hwbWd1Q1NhQk51ckRzMU11OFhtX2NEQlFHM3JDS2Z2MXMz?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-28T06:46:20.000Z",
+   "keepDays": 21,
+   "country": null
   },
   {
    "title": "Pale Fire Capital lifts its Tripadvisor stake to 8.7% from 7.4%",
@@ -319,15 +733,6 @@
    "source": "MLQ.ai",
    "category": "Competitors",
    "publishedAt": "2026-11-28T05:03:39.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "7 of the best-rated restaurants in Widnes according to Tripadvisor",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVJfVVhZZEVmX1NsMkZla2kxdzllR29xcXNPanhuSjBERWh1bjM5QjcxMXgyWkUtbWNaQ3VaYmVMUE5FbDh2R2F0b1VaUVY2ME9mQVdQSl9xcU5ubkE0RkdPQ2RXODhQeGpYSmtZX1ZxZ3lHSGpqN1JKODZnc1dnMC1WSkFEaEgxUl91Q28tR3Q5UzAwOHY5NEt6aFdoSU0?oc=5",
-   "source": "Runcorn and Widnes World",
-   "category": "Competitors",
-   "publishedAt": "2026-11-28T05:00:00.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -395,6 +800,15 @@
    "country": null
   },
   {
+   "title": "7 of the best-rated restaurants in Widnes according to Tripadvisor",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVJfVVhZZEVmX1NsMkZla2kxdzllR29xcXNPanhuSjBERWh1bjM5QjcxMXgyWkUtbWNaQ3VaYmVMUE5FbDh2R2F0b1VaUVY2ME9mQVdQSl9xcU5ubkE0RkdPQ2RXODhQeGpYSmtZX1ZxZ3lHSGpqN1JKODZnc1dnMC1WSkFEaEgxUl91Q28tR3Q5UzAwOHY5NEt6aFdoSU0?oc=5",
+   "source": "Runcorn and Widnes World",
+   "category": "Competitors",
+   "publishedAt": "2026-11-28T05:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "The 'absolute gem' of cafe serving the best hot chocolate in Colchester",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWlCQURLMEQ5SGRHYVFFZVFEcFJwbkx5MXhla3VxaV9kV2E5andveUtFRnhOaGphWGZuWWV4OEtUZmt0czVMdENBM1htSmlrc3M1aFg4bXJyTFBReEFDSEFveXlYTW9KV0xiLUduNUFGLVFmbTEyT3NDbGV5aldYWGExaHp3MVNwY1IxRWY4T1VKM192Z0hna0lwcjBTUkdVV2Vr?oc=5",
    "source": "Colchester Gazette",
@@ -414,10 +828,19 @@
   },
   {
    "title": "Form 13D/A TripAdvisor For: 27 November By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0ZQYVJhNWE3Tm1PTkN2ZHhaVXRrY2dsTmc2UGFxbHM4ZlNpX0s1UG9BcnFRbHpldlM4aWpnY2pLMEF0WDFfb2hXT2xHaHZ4bnBlT2VzSjNKYm1HZ3dac0ExWEhqNWYtdzlzcWVTcE5BMW5DcUc4dW9KT0ZuZV9sbF9URHI5dFdfNXhIQ1k3RW5BeTJTSlRzQkxYN25MeU0?oc=5",
-   "source": "Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS25EOEotQ1hsWTFab3o5aHlnUFpWZ3VBN083RUxxcEF4VmtxRVNQdUJ3blhITF8yOW85aV9iQXFueEp5UFNsZXpSWEJMekRESE5sWEpScHd1MnVybF90ZUx4cVhleWhQTkFUU1FhNnZjWkpuNFNKVDY1Y3B6aUtZSFdtOTNzczk0QXI3WWRYYWtQTl8za0l4ZS1vakZyQkU?oc=5",
+   "source": "Investing.com Nigeria",
    "category": "Competitors",
-   "publishedAt": "2026-11-28T03:21:02.000Z",
+   "publishedAt": "2026-11-28T03:17:18.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Explained: Citi Rewards Card blacklist for travel-related transactions",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2t2Yi1qdy1pVWhfUHEyRldoOHFUUHVKUjdNOW5Kd2NVTktiYzcwcm5JVkpFcFBtc1VBZVB2RVhacWVYZjZBc1cyVmw1WXlxQjJBT3ItZ3RxRG5JOGsyaVgyWFpZMlQ2bE5CNTJCTXJMb1k0Yllub2tlcll6X2YyMkg0LWFqTkd6NlRncGtfQXpXSk9aelNna1JNMFNiX0xmcUIybg?oc=5",
+   "source": "The MileLion",
+   "category": "Competitors",
+   "publishedAt": "2026-11-28T03:00:26.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -503,11 +926,20 @@
    "country": null
   },
   {
-   "title": "Pale Fire Capital SE Adds 1.48 Million Tripadvisor Inc (TRIP) Sh",
+   "title": "Pale Fire Capital SE Adds 1.48 Million Tripadvisor Inc (TRIP) Shares -- Stock Trades 52% Below GF Value",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2NVRXpfUWFYQWVVT2o2cmx5MUJxTlUySVpMTVJyUndKYnJiOGJhQW5wU1RjUnFMSTExVU5vVWp5N0plc3dsZTRIakZqTFVjdlpKLXRQQ2l6MUI1UEc3bFFWWUp6Z2lxTXdadEhxR0IxZ2dHU09wMGt3NnJUc2xZY1JjUnVOMV9FTFhmbTZodnNvMlo4bGlIQU5VQURQZVE5WlZUckFkVnZLVnUzSmtSMHNyUl9rN0E2TGppVlg3bTg1Ym0yM19WNUJJUFZKTE1U?oc=5",
    "source": "GuruFocus",
    "category": "Competitors",
    "publishedAt": "2026-11-27T22:35:43.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Yatra Online Stock Price Forecast. Should You Buy YTRA?",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKQ1ZFZE1QQ1NJVmVfRkFXMXh6bXZxRV9CX2dvZE5YRVhPWlFUQzNfaXpBTWllOWVLV3pTb2UxUjlBelR6QUI4dw?oc=5",
+   "source": "StockInvest.us",
+   "category": "India travel",
+   "publishedAt": "2026-11-27T22:33:52.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -580,6 +1012,15 @@
    "source": "Digital Music News",
    "category": "Live entertainment",
    "publishedAt": "2026-11-27T19:52:18.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Convert 5 QAR (Qatari Rial) to AXS (Axie Infinity)",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13cDd0Q0xRSzFpX0hpVE9QclpDdXd0Y054cGhodGw2ZUlQaTVCZml0QS1uOEtLNmxHQV81MG9xN0lqQk5icWZVS0dsZl9YbGRaWjl3M3VFRHQ0dw?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T18:51:00.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -712,7 +1153,7 @@
   {
    "title": "Looping Experiences appoints Xavier Desaulles as CEO to lead its next phase of growth in Europe",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5haU4wS2JFMWlxTV9iaGJpSE02LUREOGpyTnAwbnpCTUw2enJhcU5DYVoyNGhJRkVzVVIwbDVQTkJFZFEwam9LaWw5TDJoaW5WNFZGMExGZ3dGc0tab2pEaGhadDB1UWFncm56LWhpNy05cnRV?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-27T12:56:37.000Z",
    "keepDays": 21,
@@ -739,7 +1180,7 @@
   {
    "title": "Universal UK resort could bring £66m and 1.3 million visitors to Milton Keynes",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQemlvZTBHWWhRc05Ua1RCNzkwcWtmVENiTlNvcWVwRlY1WEVpQjV1RlFJYjhVRnh0cUVIY3VfUHpIb2ptV2lVZTZQemVCQlNoN2FPb3d2bDZYdVB0WmVTSDAwQU5uZjdWbWtn?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-27T12:16:30.000Z",
    "keepDays": 21,
@@ -780,6 +1221,15 @@
    "publishedAt": "2026-11-27T11:36:23.000Z",
    "keepDays": 21,
    "country": "Saudi Arabia"
+  },
+  {
+   "title": "Bismil Ki Mehfil Announces Delhi Concert on 16 January 2027; Tickets Now Live on BookMyShow",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWZUNW5KYi1OM2Iza2hIQ2VqN0FWS1lxem10ZXlaTVpxeWJVbjRjZGdQb1k1azdrd19WdGZKb0hPUEVmSHFiVDl0WmpQQ21wdVNocHBoeVJ5LVNPdy0xZnB4NnYzOHYwMVNoRWJ4NTlPRHFmX0VJb0lKeXRnMnhQalZkeVpRZXlSZ19Sa0FpS2NxRFNEdWRNMnFCOFRxbDdWMUdrbENUMEVaaEFnVTBGUmpndkgwT3NLaHU5QnZlSjRKTEhSWlljQQ?oc=5",
+   "source": "Passionate In Marketing",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T11:19:48.000Z",
+   "keepDays": 21,
+   "country": "India"
   },
   {
    "title": "Best Black Friday Ticket Deals 2026: Here’s How to Shop Affordable Concert Tickets Online",
@@ -863,6 +1313,15 @@
    "country": null
   },
   {
+   "title": "Live Nation Entertainment (LYV) Stock Price, News & Analysis",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YWFI0YmQ5cFY1WGNvZ09SSGYxY0RLUlNpLTlrLUVRYmV2WVFGelpwWFBOSlRmVWFmSzJUUEE4bXJObHg3MHRGZnVxdDNZNTNjT2c?oc=5",
+   "source": "Stock Titan",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Give the gift of live entertainment at M&S Bank Arena this Christmas",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnhQM1hUQWZMTXd6cjVwN01tM2hqOGpHRF92Q2tNOHRJYm16M1Q3MDBrNzloTjl4Z0RtcTNkLWw5RUxreG9rQ2wwUnBhalJ1UTcyeEtNUGJqcGVqSkk1Z3o4b3NQX3cxVWItWTgxd2hDam1QSWoxdWt4aTdIUjZmMHBGN0hsaFJ0QWJHVFF5VFFiNnFTNkZpeVpOaXBXNFpsYkFLN2ptbENpUQ?oc=5",
    "source": "The Guide Liverpool |",
@@ -870,6 +1329,15 @@
    "publishedAt": "2026-11-27T08:00:00.000Z",
    "keepDays": 21,
    "country": null
+  },
+  {
+   "title": "India’s Black Friday Sale euphoria moves from shelves to the skies",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPejFFWGdCckZJRVVCN1ZieTJGNDFMQ19BYlNRcHNyV1MyeTZGdFdmNnpFVWNBdHlOdGpWR1g2MXNEN3haamUxcnp1SFl6b2RWdXNwRzRUQlFycHVjNHFtdDBJYXR4OGVpcERmbnFYYkcxcFRjbEJfTXpGNVl0aDRCX0hjZ3MtM2FtRUxVRDVPLWphWkpSVFplMDJkQ0wxNFVhUUtNY0pQeHpYWG51VnE0bVBQUnhDRUNpTFBSblJmX0RhTlBNbTJDZjd3US14QkZQNk1Oc1dQSl8xX0t4d3RGSTcyLWkxWlpsZ0VNVkVLeUhlbHFHQnB0T0R5RFhBSGE2dU1OSTVpMmk4V1lULTJmQVhNVGoxTUFJN09xdExXQdIBpAJBVV95cUxNZnhHUFVOLUg1ZW9YZG9ENHdFSEdub2JVaGUyUlpEWjlTR0o2MGxSU3o3Z09HQkVCOGN3Q2ZXTHZ6QW45X0RlUkh3eUp0VTA4RE5QekZUQnJDZnd3RjhMOV9sNTN0WVJyQnh2VEQycEprbVpiWHROcjJkRzNpcjZCd3JKQUxHd2puTXBCOGlYVnVMNXc1QmVWTnBVTXZVRC12bE15Sjg3eXNoZkdnb0MwQXlPVUt0Nld2WWxPbm9WdDd2SGJ6M0wzLVE5eUFZSENwbXRUZnRZcnQtWVozcGpwN1NIdWVhSUJUR2hOYXVxNGpHclgtN0VhQWQtTmFSTHY0Nm9uNjAyd0gtbkhCRG1GaWU5c1lnTGdFQVpMdTBkT19KLU5T?oc=5",
+   "source": "The Economic Times",
+   "category": "India travel",
+   "publishedAt": "2026-11-27T08:00:00.000Z",
+   "keepDays": 21,
+   "country": "India"
   },
   {
    "title": "Saint Viator vs Carmel - Boys Varsity Basketball 11/28/2026 | Watch Live & On Demand",
@@ -944,6 +1412,24 @@
    "country": "UAE"
   },
   {
+   "title": "Convert 1 AXS (Axie Infinity) to KWD (Kuwaiti Dinar)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91bFZFRkpST21RN3RrOG9OUmVHaHh0M2tPZmNiU1c4cVA1VHhQcnlSS0Y1QUJKSHBQenZyQjdZMTlMMTUydzBiaUVzcjZ3LWVSNlg5Yk5OUQ?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T05:31:37.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "First look inside overhauled leisure complex after £2.4m transformation",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXRJY2VGVG05a0lEem9QUjlYQ1AxT3FLRVFmSERuOXFmYzNCbVhpSUo3ZE1qMTNVZXBhd0k0cTlDaDVDMF84MnhkSzc1dXZrWjZtdl9qR211X0pxM0pVMWJjVEdtXzdFcEdaOE5BYXhLYjVlMVNudFlMUEhCbjF6bzM5NUh2blBRb3VPNVJOQVBlZU5tTGRqSjFMT3ZCMkljZGk3TlJSdWttWVB3YUE?oc=5",
+   "source": "Kent Online",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T05:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "7 of the best-rated Chinese restaurants in Warrington according to Tripadvisor",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUV3NjlObmVTaE9GdHZJTDdwY0VfUTBuaDRQSkxTbm9IMXRjcy1GNms0S1Rpa2d6akVaZnJ1Ym9WVVdDWFZiRlpnT3RGSGxaMjZwOGpoZVo4UTI2dGVmWjA1TGFXU2p6Y0ZoU0I2R3NIYTVyMTZud2ZOOWZaLXRJNHFYR1ZVRGZ1V3lhUXI3d0ZwdjVCYkJwTkpEZGpxR081M3dGLXVES2RxNEtk?oc=5",
    "source": "Warrington Guardian",
@@ -958,15 +1444,6 @@
    "source": "IMPACT Magazine",
    "category": "India travel",
    "publishedAt": "2026-11-27T04:57:31.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "MakeMyTrip turns Kolams into vacation wish lists.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWm9KSWc0R2xQT0NIWU8tdUVaQW5rV2phMXNjcHlhTUpJa1BCTFhpOWVBdGRiMVpRVWdxaktYVFRYYjlSUVgtMlZhLW1ldmpLaGtzRVRqUENxWHhqNkEwRks1T2F6RkpIc01ISkVzQzhpVV9LNVo3VnZOdXB2NXpZQjNvUUxNalpqRFU0?oc=5",
-   "source": "Adgully",
-   "category": "India travel",
-   "publishedAt": "2026-11-27T03:47:22.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -1025,6 +1502,15 @@
    "country": null
   },
   {
+   "title": "Convert 0.001 AXS (Axie Infinity) to ISK (Icelandic Króna)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0ZWphbXFmM0ZSeDZxSThLY0djbHNodHJuT2ltaG1IaHkxbFhvUWVFRGF6VUZzQU1NbUN2YW5EWmp1T1NuN093MXNLZHp6YUFtX2Q4cHFuUzV0SVgyTXVZ?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-27T00:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Code Kunst to Release New Full-Length Album Next Month, Featuring BTS's Jung Kook and Crush",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95aV8weFllMzl5M0tuY3VEN2RKY0ZnQkhJdHNEZ1pPVGEtcWJtRGdTNkZseTVjRlVMMEpfX05MTm1GbERQNkgxRWVZLXBSbzBvNzdqQmMyQ09aUzBjVGpJaUFHLXBGd9IBZkFVX3lxTE95aV8weFllMzl5M0tuY3VEN2RKY0ZnQkhJdHNEZ1pPVGEtcWJtRGdTNkZseTVjRlVMMEpfX05MTm1GbERQNkgxRWVZLXBSbzBvNzdqQmMyQ09aUzBjVGpJaUFHLXBGdw?oc=5",
    "source": "SBS 뉴스",
@@ -1048,6 +1534,15 @@
    "source": "Upgraded Points",
    "category": "Competitors",
    "publishedAt": "2026-11-26T22:45:01.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Aussies lose it over half-price theme park tickets",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDNGbDg5LVp3ODBENmtoZkdQREM1QXJRUVZXYmtSWnRUek1keThCOTRmWWdEaVdCSld5akdHWEZFY1BtTE5uTU9sQ3l0YkR5RHlPaGt5Y19OX3pZZDFqVE5pMHRWdWtoVWhOUlRMZEsyaTZkRU1WNmMtWmVxb0NoTUJDQlg2ODZPNVV1aW5NMHNqTUo0aVoyaHVpaEwtZXFlLTlxa0hsYnc5TUNVcVBmdU1mbi1JWEVD0gG-AUFVX3lxTE9zQ09WOXFnUDJsWjd1NjlueEV5NEZFZHNycXY3U1d4TEIyUDFTMi1zN253SHpMT0NRZVR6MjdFaTNObWdYNlBvTnZXNEZzWWl3VkJ3M1ZvRnVuaG9EcDR0ckMzLWwyUmhVaTJCcGZ0Z3lNTFZITDBnQ3JhTW9hRTN6TjNSZFpVcFd4MzF5N0w1RjRRc3FmZEZMeEt0dkFxLWM2eUdpQUlTczdMV3dxUl9fZ2JQVVBPZmw1b3VGb0E?oc=5",
+   "source": "Escape Australia",
+   "category": "Competitors",
+   "publishedAt": "2026-11-26T22:42:49.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -1131,15 +1626,6 @@
    "publishedAt": "2026-11-26T17:07:27.000Z",
    "keepDays": 21,
    "country": "India"
-  },
-  {
-   "title": "​Bright lights to desert heights: the Mellors Group story",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93UWM2ODVXanFVWW9jb3hqNkpKTUk1VzVyQ19GSF9meXdqY1N5TFhZZWR2T19nQUlWWjNnSGt0NmNQLW9GYjVBRVZ4SkdtTG1PM01mVHpwRzRsWldLMmdv?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-26T16:32:59.000Z",
-   "keepDays": 21,
-   "country": null
   },
   {
    "title": "In Praise of Kiwi.com",
@@ -1268,6 +1754,15 @@
    "country": null
   },
   {
+   "title": "Live Nation blames \"undesirable\" location of Cornwall venue for low ticket sales",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkUxc1lJTXVOU25RcWMzVjZKYzk1WUlzYi16MTBMZnJDSXk5Mi05ZnItRHZiX21aS01sVzBIVFk0SnJFdVl3V3BMSHFGRVJBZExLLXJXNklEMGhPUXhMY3lrYWdKVlp1RjNYYk5HOHZnODdDN1BFcXI2SVkzYmFTeVBxcmFsSC1oWEpRMjE1WElVdFhuYXd0Z21VcWJSOU82TkE?oc=5",
+   "source": "Mixmag",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-26T13:38:19.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Facilities Director Job at Sioux Falls Zoo & Aquarium in Sioux Falls, United States",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEZtWWN0NVBuZ01ZRUlGdU9wVmk4NXNhQ3pOQ0ZjZW5VRFRKYmNXSi1tTDN4UzV2SGkzX29LMXFVUjVKQzN6OTFOZlhUUUlWT19MeUxHUXlydVlQSWNYUHNiYWtHUmZSQnBaeTdxSUo3SGFwMTBtNW1XN3NaOTdjLS1YQlBuRnpGRjdIR0oyaWZtdw?oc=5",
    "source": "blooloop",
@@ -1284,6 +1779,15 @@
    "publishedAt": "2026-11-26T13:31:22.000Z",
    "keepDays": 21,
    "country": "UK"
+  },
+  {
+   "title": "MakeMyTrip turns Kolams into vacation wish lists.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWm9KSWc0R2xQT0NIWU8tdUVaQW5rV2phMXNjcHlhTUpJa1BCTFhpOWVBdGRiMVpRVWdxaktYVFRYYjlSUVgtMlZhLW1ldmpLaGtzRVRqUENxWHhqNkEwRks1T2F6RkpIc01ISkVzQzhpVV9LNVo3VnZOdXB2NXpZQjNvUUxNalpqRFU0?oc=5",
+   "source": "Adgully",
+   "category": "India travel",
+   "publishedAt": "2026-11-26T13:23:21.000Z",
+   "keepDays": 21,
+   "country": null
   },
   {
    "title": "Dublin venue named world's most underrated tourist attraction",
@@ -1430,6 +1934,15 @@
    "country": null
   },
   {
+   "title": "​Bright lights to desert heights: the Mellors Group story",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ySDA4a0R1WlRGaWF0ekNSaE5WQjg1WlhGdGlOUHgyR3llUmJCOG9iT3lKTFBCeFNjR0U0cUd6c0hSYlptOHphM1BIaUtxRm5HNTB5dER3?oc=5",
+   "source": "blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-26T10:16:51.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Live Nation Challenges 1 Million Pound Cornwall Lawsuit",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kaThjdExiQy00YllYRER6U3VwX1NyZmExbm5qVE43ZndBVlkzRi1ncndUaE0zRl94bGtxbEt6SHczalB5RlNGcnlRRXp0cnlXY3U5VmRXNFNwdktETEpYNnNWSUtDOW8?oc=5",
    "source": "Demokratis.co.id",
@@ -1476,21 +1989,12 @@
   },
   {
    "title": "Korean Concert Industry Welcomes Korea-China FTA Pact but Calls for Removal of Practical Barriers",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYTktS0RQTnVtZDN3elZQUUFjMW4xZG1pZGJ4Vk42OWZwUUtQd1h0R2E4cWVQR09wZzlqc19JUXFnZlRFdzBFd0lIOVAxUEpncHNvdkZVZmN3Znp5VFJxMWxuWjEySVZpS1E?oc=5",
-   "source": "news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNQ1RYWDRhY0hEQTFYM0tkWDEyMko4M0kxZm9XUDNFemxmMkZ2Q1VKOTJXYmVwcjY5UWx6eWtMQzh4SFU1cVlGOTdVZEZuMFRSeVRWUlNBdGpMbUNEWmNrVHUxV1JCaVVaTVRuYzZR?oc=5",
+   "source": "mnews.sbs.co.kr",
    "category": "Live entertainment",
    "publishedAt": "2026-11-26T08:57:53.000Z",
    "keepDays": 21,
    "country": "South Korea"
-  },
-  {
-   "title": "India’s Black Friday Sale euphoria moves from shelves to the skies",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPejFFWGdCckZJRVVCN1ZieTJGNDFMQ19BYlNRcHNyV1MyeTZGdFdmNnpFVWNBdHlOdGpWR1g2MXNEN3haamUxcnp1SFl6b2RWdXNwRzRUQlFycHVjNHFtdDBJYXR4OGVpcERmbnFYYkcxcFRjbEJfTXpGNVl0aDRCX0hjZ3MtM2FtRUxVRDVPLWphWkpSVFplMDJkQ0wxNFVhUUtNY0pQeHpYWG51VnE0bVBQUnhDRUNpTFBSblJmX0RhTlBNbTJDZjd3US14QkZQNk1Oc1dQSl8xX0t4d3RGSTcyLWkxWlpsZ0VNVkVLeUhlbHFHQnB0T0R5RFhBSGE2dU1OSTVpMmk4V1lULTJmQVhNVGoxTUFJN09xdExXQdIBpAJBVV95cUxNZnhHUFVOLUg1ZW9YZG9ENHdFSEdub2JVaGUyUlpEWjlTR0o2MGxSU3o3Z09HQkVCOGN3Q2ZXTHZ6QW45X0RlUkh3eUp0VTA4RE5QekZUQnJDZnd3RjhMOV9sNTN0WVJyQnh2VEQycEprbVpiWHROcjJkRzNpcjZCd3JKQUxHd2puTXBCOGlYVnVMNXc1QmVWTnBVTXZVRC12bE15Sjg3eXNoZkdnb0MwQXlPVUt0Nld2WWxPbm9WdDd2SGJ6M0wzLVE5eUFZSENwbXRUZnRZcnQtWVozcGpwN1NIdWVhSUJUR2hOYXVxNGpHclgtN0VhQWQtTmFSTHY0Nm9uNjAyd0gtbkhCRG1GaWU5c1lnTGdFQVpMdTBkT19KLU5T?oc=5",
-   "source": "The Economic Times",
-   "category": "India travel",
-   "publishedAt": "2026-11-26T08:28:49.000Z",
-   "keepDays": 21,
-   "country": "India"
   },
   {
    "title": "Opinion News, Articles, Links & Posts",
@@ -1544,6 +2048,15 @@
    "category": "Live entertainment",
    "publishedAt": "2026-11-26T06:53:00.000Z",
    "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Kathryn Gallagher Gives a Look Into Jagged Little Pill At TodayTix Concert",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3FLbTV2UUc2OEkyMXFIVHdGZnVTMF9JUnFvY3JyendCUjlkWkNnazlWVlVnTW9KNlg2RWhxUHNJVkFqdTM2aGVOY3VTOFBDUnR6WDMzOHpqcnFKYWJIOWplRW11YkZVSzg5YjRhV2ZyTmVWSUo2b0ZJOUxfNm9COHlEYTdKLVRKbS01Y3lweC11M05DOFBIdmN0UUNmUQ?oc=5",
+   "source": "Times Square Chronicles",
+   "category": "Competitors",
+   "publishedAt": "2026-11-26T06:43:06.000Z",
+   "keepDays": 30,
    "country": null
   },
   {
@@ -1628,6 +2141,15 @@
    "country": null
   },
   {
+   "title": "Convert 1 AXS (Axie Infinity) to PHP (Philippine Peso)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VOUl4dGs5VEdVUzM5bFRRWUFpak1kUVhZc2V1UkxzSVpWZ3F3SzhaWEE1dENiNF9VaVNfN2JJWE1WSzl1WUdBenhCSlRObTNLNG90anRBdw?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-26T03:11:33.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "10 Years Since the Hallyu Ban, Will K-pop Concerts Resume in China? Concert Industry: “Discrimination in Pre-Screening Must End”",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oSnl1QkhCZlU1ZmI3UHI2c3FHNjZ6T3J2LTVZcXVadUpNMjVudm9XREQ1ZjY0ajJnX1ZsS2o3RWtxaGllNlFRc1BZN1dSeTBhd294RjN3?oc=5",
    "source": "매일경제",
@@ -1664,20 +2186,20 @@
    "country": "Thailand"
   },
   {
-   "title": "Expedia Group Agrees to Acquire Kiwi.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6NzB6dDBJWUFGVjdrMUZ5VU9od2Y5bC1WQjNKdEptVjhwVzc5bTRzcm9MX0J0RUJ3eUpTbklNUGpTQk9CM3RVVEpGemp5WEU5YlIzWmVmT0lOZUxBLVkzdllKNTZ3WHQ4eDNCUFhzNGJHT0pKSnFFcg?oc=5",
-   "source": "Wisevoter",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-26T01:43:40.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
    "title": "Live Nation Blames Venue Location, Disputes Concert Obligations in £1 Million Cornwall Lawsuit",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3Q2UzRmQ1ZwMjVrSEFraWhNSGY3UjJBUERaSjlDSExIX2UzaVN1X1VZVlJoZnE2MlNTYmV0ZnVMRTJPa3dCdjRkUVVlc3VRRWJUTFk0WXZkQ0p1dnFrcjVFT0RWWTRZRW96VFR5N0lHVmVVdTFVUDRUa2VDYnd1WER3RTEybTV3QnlPTw?oc=5",
    "source": "TicketNews",
    "category": "Live entertainment",
    "publishedAt": "2026-11-26T01:13:24.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Team Highlights: Varsity Boys Basketball Warren Township High School vs. Mundelein High School - WTHS",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FWW1GZEhhckZNMXFwV0VWNjNDZzZZbzk3eG9FQWgxY0JGbHF1Qm0wOUNXSW1nVFctM1JYUzVZNGNNZUlrWEFPeTFWSjhidkZpb1RYMzBjUFZmZWVnTkxUYjNB?oc=5",
+   "source": "NFHS Network",
+   "category": "Competitors",
+   "publishedAt": "2026-11-26T01:00:00.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -1707,6 +2229,15 @@
    "publishedAt": "2026-11-25T23:21:39.000Z",
    "keepDays": 21,
    "country": null
+  },
+  {
+   "title": "Convert 1 AXS (Axie Infinity) to NZD (New Zealand Dollar)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83MXgwREhpbDFiX196WVExYmRMbkQybHQ0Z2FwTS1xb1lvS24xMkQtY1k2dTBUbVlUa2NxcDBzYUFQYWZ2ZDJ5cGhJVFBIMXRrak5lQXVqNA?oc=5",
+   "source": "Bybit",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T22:59:13.000Z",
+   "keepDays": 21,
+   "country": "New Zealand"
   },
   {
    "title": "SA-linked firm raises $38m for mobile connectivity",
@@ -2078,6 +2609,15 @@
    "country": null
   },
   {
+   "title": "Expedia Group agrees to acquire Kiwi.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5neWl5Q29iS0p1bFp1a0FFQmZyZVNfczMxdmtJaFA4SThzcXo2WTcyRlZubHRRckY4ZkpvejZUTEdzc0FoR3dtN3lpeXR4Ujk1dm1WQUxvNGs5eWZvM2ZGQnh5aVNhWkpxODhETnNfOTVhRUVTMjJ3VA?oc=5",
+   "source": "Crypto Briefing",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-25T14:28:10.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Expedia Group to Acquire Kiwi.com, Expanding European Flight Booking Capabilities",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjY1eFVmZF83bVBhQlA4VktENkN5RWhWUDNFaElKNGxLeHFlWUVRWG5Ec0xCWGU5Nk1RMURUMTZwdWJXZFFGeUdEYlZlc1VNOWdBZ2tWMFVtVlNyNTVwbnRJbTlUZ0dkdHE5TXZRXzR0MFlpUUw3aFRLUzRYOW12bTRaX2JDblhNU1ZPRVYzanBZcWhSQ3pWZVV0SGJKdFk4dkVRYzZYOEZ1cF82b0FUWGx1ZFhOejJVX0Fn?oc=5",
    "source": "citybiz",
@@ -2112,15 +2652,6 @@
    "publishedAt": "2026-11-25T14:00:00.000Z",
    "keepDays": 21,
    "country": null
-  },
-  {
-   "title": "Convert 1 AXS (Axie Infinity) to USD (United States Dollar)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HQlhWTHVKZWFlQ1ByeHN3ck1ubS03SGFrNmVjbTJzcmhJX29vSWU4cktGQ1hTWHktdF9tcGpXQ2J1NVF0cTNrUHdld245TkZTWnFmV2l1Yw?oc=5",
-   "source": "Bybit",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-25T13:59:40.000Z",
-   "keepDays": 21,
-   "country": "USA"
   },
   {
    "title": "Le Travenues Technology Targets Leading Budget-Midmarket Hotel OTA Position in 4–5 Years",
@@ -2303,11 +2834,29 @@
    "country": null
   },
   {
+   "title": "Bit 2027 puts travel agents at the centre of industry debate",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmExQ2d4aXU3YlcxRWd1QmhyZllRQUFDTGJyS2VLeGI0Y3c4OE5Gcm42VmoybHE5dFZBcmctN0hWZGhPcHNKUVk2UnoxUUplUEFqdVJXR1FVY3lXM3A2dEN5SUFjZWlLb2RzVXJjTzBiUWpFZXVRSVFmVkVERjd0dHo0NVJ6OWxmU3kwbHpiRjdVQQ?oc=5",
+   "source": "Travel Daily News International",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-25T11:57:07.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Zero Latency | opens bookings for Jumanji: The Lost Levels",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Gcmc5b2ZoSVk1SUtfQUVncXRjNXhfUG9hMTMyaWlNbmxkeUYwZGp5Y2xkd21hVV85OGtlM043OTFtZGt2M0kzdnBvcEQ4U3dVQ1pKSmVDX0YxSjBQWG13?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-25T11:27:35.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Phoebe Bridgers extends immersive planetarium experience with new dates",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yby11OXZaVnQtRld2U3ZhSFM0am9tbm9yaTVxT0dZSEc5MVZUakM5cmxvblRISHlkRmxoUGNBX3lqVk83V3dsOC16RENqcEtLeG1zS2tIeF9aYjljSGY0YmxVQUVWMjV0LThKVjdfNEZTQQ?oc=5",
+   "source": "Blooloop",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T11:22:33.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -2319,15 +2868,6 @@
    "publishedAt": "2026-11-25T11:22:33.000Z",
    "keepDays": 21,
    "country": "USA"
-  },
-  {
-   "title": "Phoebe Bridgers extends immersive planetarium experience with new dates",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yby11OXZaVnQtRld2U3ZhSFM0am9tbm9yaTVxT0dZSEc5MVZUakM5cmxvblRISHlkRmxoUGNBX3lqVk83V3dsOC16RENqcEtLeG1zS2tIeF9aYjljSGY0YmxVQUVWMjV0LThKVjdfNEZTQQ?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-25T11:22:33.000Z",
-   "keepDays": 21,
-   "country": null
   },
   {
    "title": "Experience UK announces expanded programme for InnovateX 2027",
@@ -2364,6 +2904,15 @@
    "publishedAt": "2026-11-25T11:00:00.000Z",
    "keepDays": 21,
    "country": "Thailand"
+  },
+  {
+   "title": "UAE and UN Tourism strengthen cooperation on sustainable sourism",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTlmVTJaZFpwS3FfdV9sYjVNTjZ4Qk9KTFdsbl9GY2xqelZwZ1RhbjFyZmZ1OGUyX2sxeEtHbm05RUZnU1RYR2FXT3ZlbllLWXMySGtLZmhxczh0YVlWeW9zMUFiNnJ4MTNKYVNJdWRtQmpKXzNWRkd0S2VNUzNrZ3cxQ2VlWnZCeUVlX3MteWFhM2pLMFQ1NE5GZkw0X2FMWG93aXozSGFieWt6NnRmMXdhcGxMS1lVV1lkZQ?oc=5",
+   "source": "Travel Daily News International",
+   "category": "Travel tech & funding",
+   "publishedAt": "2026-11-25T10:43:44.000Z",
+   "keepDays": 21,
+   "country": "UAE"
   },
   {
    "title": "BermudAir announces 18 new routes and 10 destinations for 2027",
@@ -2555,6 +3104,15 @@
    "country": null
   },
   {
+   "title": "Axie Infinity Price Today in Australia | AXS to AUD Live Price & Chart",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZMkxLMGsyakJxc2tER3VUV050Y0hIbkE5Z0hDSlNES3VaNVk1NXBMN2xHRXRzVFlSV1JBQ2hDeGZWblpLSGZnODM3UWQyZDRxSV8taU8xVjNza3o0TlE?oc=5",
+   "source": "Binance",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T07:07:00.000Z",
+   "keepDays": 21,
+   "country": "Australia"
+  },
+  {
    "title": "6 Airlines, 1 App: Why Lufthansa Group Wants To Be a Superbrand",
    "link": "https://skift.com/2026/11/25/6-airlines-1-app-why-lufthansa-group-wants-to-be-a-superbrand/",
    "source": "Skift",
@@ -2618,6 +3176,15 @@
    "country": "Qatar"
   },
   {
+   "title": "1.2 Lakh Fans, ₹7 Crore Sponsorship Bid: Diljit Dosanjh Sets New Concert Benchmark in Ahmedabad",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdjNKVDdRTkZrRkhacEYzZmw5M0dacndkck9obkk1bGdHVkRFbTdMZWlNdzZjNVBIaDg0dm55RGtsUjhTUnhXNDl4WU5IRXJhTV95ZDJRTkNVZDVINUFvUERIcHdCdnFWeFlxbmo0VFJ1TGlpOG5kdi1kN3FMNzZEYjdzQU84cU9GbDZLQ3BReHl2eUpCaWtRTG1Meng1ZW0xTEFmMUNwdTdONnZMQlA0OXNWWTZtSVZSWFJZUzlVTGtKNkZ0ZkZPcVpjWFhneWwtalFtUg?oc=5",
+   "source": "EventFAQs",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T06:23:56.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Fornova knows what your hotel room is really selling for",
    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBjeXZDSTlwWWFUempHTnp6WFhLWU1zc2x0dGJfMWhBTGd3ZzNScFF1QU5IV3V3WjRfTmFDRzJXQ0E?oc=5",
    "source": "yespress.io",
@@ -2643,6 +3210,15 @@
    "publishedAt": "2026-11-25T06:15:03.000Z",
    "keepDays": 21,
    "country": null
+  },
+  {
+   "title": "Hiphop Tamizha Adhi Returns To Malaysia In 2027",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwcFFMcGFfbVhqNWo5Z1hCYmRuekhZSUJRaVlFMDBfN09GT2NFMnBzUWM0X0ZvOEQzb3FWZWlYZ2VPYmp6UmVjXy1sQkZZUXVEVjNUd0xoZlVZVXE2eXk2SkFB?oc=5",
+   "source": "Bernama",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T06:14:13.000Z",
+   "keepDays": 21,
+   "country": "Malaysia"
   },
   {
    "title": "How social media and destinations are rethinking travel inspiration",
@@ -3023,6 +3599,15 @@
    "country": "USA"
   },
   {
+   "title": "Stagedoor Rewards Launches as UK’s First Fee-Free Theatre Ticketing App",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTNCVktBVldObE44WXo0UXFGdHB2RWJXeUpHVjlxMU5XV0ZXVE41QzBqSXU2NlFobnRsYWhDd18zdkZQbWhTWWhRNm1xSVlUbjI5dFBjMDAyeFA4WFVMRmI5MzdsODVhMW1IMk9ORVFKRGJSV0ZjdVVmMnA5b0Z4SlkwU056eHBIVHppWFNhUEwwOWY0?oc=5",
+   "source": "TicketNews",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-25T00:51:02.000Z",
+   "keepDays": 21,
+   "country": "UK"
+  },
+  {
    "title": "Ticketing-System Glitch Hits Freya Skye Fans at Milwaukee Concert",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BczBtX2RIZXN0cy1taXB1VGpVTktfUnJkWnFBZ3dzc1VIdjBLVHFGVl8xZ25UMWRhMEdYYjlBSU1OWGdrSjBQYTlval90T29DV2MxTjNuNExnOXl4dFpVWXk4SVAyTUw1eFk1ZW9oczNTX3J1V0dlX1ln?oc=5",
    "source": "TicketNews",
@@ -3167,15 +3752,6 @@
    "country": "USA"
   },
   {
-   "title": "Convert 100 NOK (Norwegian Kroner) to AXS (Axie Infinity)",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2am5VdkR5am9TWEVmSWhhWlNhWjJPNTd5ZkhYVVlTVm5xWG1ZMWV0U3B5eHc3SGZKU0hwbWd1Q1NhQk51ckRzMU11OFhtX2NEQlFHM3JDS2Z2MXMz?oc=5",
-   "source": "Bybit",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-25T00:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
    "title": "5 Ways to Build Trust with Travel Forums",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xYlBtdHdlZDdPTEVJSTZ5Q0NmbnNEUWZsMmtTdTUzWkFrZmxzSXFFd2J0emhQd2h0NnpBbXlaVERtRzFjMURRVzNrRjJqYm83RElEaW93TkVNOFV1YkVfQ25MOHh3bzNwYUZLOTAwV3ktRm9EQVIwa1dPVQ?oc=5",
    "source": "Arival",
@@ -3226,6 +3802,15 @@
    "source": "Digital Music News",
    "category": "Live entertainment",
    "publishedAt": "2026-11-24T22:44:02.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "RAA takes centre stage at the Entertainment Centre",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkd6MTlGclNfOTFROTF5Mm40YUxIWGNtSVJsWF9YQmRyM3lCSkxWRXM0ZmVta1NxSXoyLU5xVUJFb0RBX09VaVVyaXhjcDNldGhyV2hNQXl6b2pmUm9ueXBLTmx6TlZZbmF3TUVxVU1hZVM0TUVBb3FzaE5oYy1mNncyR2dZUTA1cWVfWF9KS1otbTFzQk5r?oc=5",
+   "source": "RAA Daily",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-24T22:32:07.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -3289,6 +3874,15 @@
    "source": "Digital Music News",
    "category": "Live entertainment",
    "publishedAt": "2026-11-24T21:44:42.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Ayra Starr Brooklyn tickets on sale at Brooklyn Paramount",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZEtRUkg0djM1aXpSMVFvXy0zbGxjd1VFQ25NLWpJbFBFTWlkVGdQYWVHSE05Z1BRT0drUjJjLWxoaG1tbjFscFV3Y2s4Q3ZMNkhTaDhZeHQ3N1pFMlJZaHZVckNLdi1ZendPVW5aVUMwRVNyX0JZaUlRUWVtekVvSnFpTm5BNndDcms2d1EwMXZNYkJJeUlqVg?oc=5",
+   "source": "TicketNews",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-24T21:25:20.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -3572,15 +4166,6 @@
    "country": null
   },
   {
-   "title": "See your favourite West End shows for less this Black Friday 2026",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkhrc1BoeEdFNmxxSWtCSnBvdDBPYzJQZHdKdXh0cjA4R0JBRWRMUU9QUnllcnpHbWYtM3RfekNZSFhIQTRfb0pCNUJJdlJONFd5dGhuV0dYckdpRmFvS0ZKVkV0enNiRlV1UU92c3B2eXU3SlRjZGMzSnZsRF9DU3pLYkRaWFI4Y0NXYXV5TWJkSmxCbGlVSzVJX0JFRTJ1?oc=5",
-   "source": "London Evening Standard",
-   "category": "Competitors",
-   "publishedAt": "2026-11-24T16:55:26.000Z",
-   "keepDays": 30,
-   "country": "UK"
-  },
-  {
    "title": "Skift Global Forum East: Five Decisions in the Room",
    "link": "https://skift.com/2026/11/24/skift-global-forum-east-five-decisions-in-the-room/",
    "source": "Skift",
@@ -3835,7 +4420,7 @@
   {
    "title": "'BTS The City Arirang' brings fan experience to Singapore’s Mandai Wildlife Reserve",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBydzhfaWlLSmt5MmR5UmZJdkdxNlkycGl4M2EtSEZRTmQyOFo5b0VoeFhhRXc0YXA2bE5fVlB1WG9MNDdEb1NfRlNrcEtQVWRlX2RWMVo3UFpEMDZ2ZWZ4cW1kakJJRjJMMWJocG43ZFU?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-24T11:34:36.000Z",
    "keepDays": 21,
@@ -4076,8 +4661,17 @@
    "country": null
   },
   {
+   "title": "Klook introduces an AI agent to manage merchants’ back-office operations",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbE13c1gzb2ZYVE5WSm5hdFFEYkVZSjFMRmY3cC1FXzNCbElvX0tiaWdTUWR0UTJnYTd4d2gwTXJ2OTlwRkc0LUd6T2N6VTZkbmYxWjhMMThZVXNUUDRvX2VNcEpYN3Vqd1NUTmZlUERjeXFQS3ZwUEpSSXM5ZU9XT1I1N0E1VElSTGN4YWlscnRDM0x4VEx6Z3A0SQ?oc=5",
+   "source": "FutureCIO",
+   "category": "Competitors",
+   "publishedAt": "2026-11-24T08:00:00.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
    "title": "Mundelein vs Saint Viator - Boys Varsity Basketball 11/24/2026 | Live & On Demand",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOMUxsektyemZ4N1FoMWlQRGlYUHM0WWxxZlpjT1I2dkQ0b2llQjlncmhOdzlkaWJnN3VXMGlqWXZ2OE1WX0d3RjZVUUhtMDBWWlhCMFFFWVFCb3U5TzNCRzNUNjRJa1laU25ZUHJOcDhSZVkyemsteG5jTG9mbHloVTM0bkl4czIxQnNHaXZSajhIaEpIYS1CTnJnbDZSYUhSOE1vVVNQMDhBN1dzVnhBRnNIbnNWYkhjeDVsekUyYnM0Q05sblY4SDdhcFpvYjJ4bGJsTV8tdlROLUdqWmt0QUV6bjFPclpCcFZOMl9GU2ZRc243a0pvbVd1bFRna2xQaHBQdW41UV9QOEtnZ0lHcjNWd1JGYTNZSXZ6UTZQVVZ3MkdrQ0JadURscUl5bV9ZR2RHSXg3N0I?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxObTNybEVLWmswWnd5bEpZWEhtSTZ1emJxaUh0OWFubmlyWWtnZ3doVE1TaHVBUUFSX09DZ1ZfLVYtdzlZYzRBOThHeTJnWVh5YjVjSHh3UVFpb0RYNjFUNFFSTEdLN2xsR0p2QjJ6MFJMMmdhTHFLQWhHZ3VmeHhINmE3MzhnX042RGsyT3lqRk5OV3dEcWtKc0hvdlZ3azZGZUNtdExnNkROMllPSFFYQ0pkR0JEamt3MjdtbEk4RFdBUEZmQ0M1RVBDWTdJbnMwUDN4U2tSN2JkSVVHWVlvZGsxb2huTkZGdkNJdlJIVFhKWVV5TURWX1BLeUpJZEEzVHEzSUtSMTJnNFV5NGRNQ21Od0NLcFBqcVN5RG5ZMUxvMnMzYXRjVGVPeU52bUxqMkMyY09RQm9kNlloNkVRRVlHa3NnWVlIN2RIVQ?oc=5",
    "source": "NFHS Network",
    "category": "Competitors",
    "publishedAt": "2026-11-24T08:00:00.000Z",
@@ -4184,15 +4778,6 @@
    "country": null
   },
   {
-   "title": "Convert 1 AXS (Axie Infinity) to RON (Romanian Leu)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTekJWUGVlR1RLNklYUGpYcUs0WWVSdjRyT3pmZGNtQTRqMU5XeFhlalg5eDRER182U2RPOFlaaGlsdlM3NVZuV0tHcTJHOHltZUFRRzY4cw?oc=5",
-   "source": "Bybit",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-24T06:05:55.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
    "title": "Metallica end Sphere Residency with $200K Charity Donations",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFhibjY5Xy1CNHdZT2FQTjQ3eVZXZTRNam0tZkZ5a1ctRVl3dExyM0U1ZFBsNWdwRU9JX1pkWVZQM1JEbjk2eDNXQm0tQmZ3bWVROG1QTFNGT2h1WVV6WGx0T1VYT3Q3WVZrbDVSSlJobFdmUmZLMER0aHgtaWNNX3VqWVBRcHNU?oc=5",
    "source": "Digital Music News",
@@ -4247,6 +4832,15 @@
    "country": null
   },
   {
+   "title": "Thousands evacuated after substance scare at UK concert",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMkxaZS1OaVpjeFBnYUQ3b2RnLWV0bFFGRWNVTDdYR3JrRjEzRG9oRnViQ3BlSktQNDV2d2dvMF9WcTctckRBSjRqVmJQb3k4U2hMRldXS3pBTnBLbGxQeEpnMlZ6a1JRbmNzSXM2bTI5bXBuQmloRE1MNmMxcTd0U1hONVhwSGdVNENCWnM2bDlpcUVBWnJZ0gGfAUFVX3lxTE5iTnBkX0RleFpUdTJrM0l5M3hXTG1wdVNmWUdXLWFvWUJ6emJkTlpCNUMtQ0FOY0JWN0NGMjZ2azRRYnl5VHNTdEY5YTVjREx0X2tJa1BJN3I2SjJ4eVhHYjJSWUhEV0wxa2VMVWZ4RHRWU2hjaFZZZzdnWUhZSm81SWYtRTFrZWw2clVFd2hDdDU5ZGNHTjlSNVlYQlRlaw?oc=5",
+   "source": "The Express Tribune",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-24T02:23:41.000Z",
+   "keepDays": 21,
+   "country": "UK"
+  },
+  {
    "title": "John Summit Quickly Sells Out LA’s Coliseum and Adds Another Show",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUdaX1Q1NXdjWWYxYU9VRTJTSHdaQW0yTnlMaVExc1VRWF9DVVVZYWYyNTgtalliRzVuQzZ2MWFkZGRfc1RXSEw3VHZFaTN3S0ZhTWlRUkVta2tDWXdHcFVhUW44Nmt5OUdlUVoxRE9ZWFFyU0dfemk4RUYtY0ttbUNR?oc=5",
    "source": "Digital Music News",
@@ -4272,6 +4866,15 @@
    "publishedAt": "2026-11-24T02:14:14.000Z",
    "keepDays": 21,
    "country": null
+  },
+  {
+   "title": "AEG Presents Expands in Japan With Creativeman Partnership",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUQ3bEE1N0E4QThaU0t6Z2d4Z3lFajhJaEhOMUY5UlhTM1dfOXlXbkkzaG5KQmdhdC1sVVlXOWJUeEF2eVJJTjU5anJkZVcwa1FPTjRKcDdsUzBSV0tlS1hUZFJkc080QXgtSHdmRHNZMjIwTUdsNVMwVnFrN1lPb3FuTmFaUU15aFdEWnIxYw?oc=5",
+   "source": "TicketNews",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-24T02:07:57.000Z",
+   "keepDays": 21,
+   "country": "Japan"
   },
   {
    "title": "Augusta’s Masters Resale Crackdown Is Squeezing Fans, Not Solving Demand",
@@ -4324,6 +4927,15 @@
    "source": "TicketNews",
    "category": "Live entertainment",
    "publishedAt": "2026-11-24T01:31:49.000Z",
+   "keepDays": 21,
+   "country": null
+  },
+  {
+   "title": "Godsmack tickets on sale in Atlantic City",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0NHYUZGdFl0ZjhaS3l3RkwzcXdOLUs0bzZodlpLb0U3UDRfemtFQkpmZUdDVFYxakFad3p2d3VuT1Z5d0xCOE5GYXhWT0RXMWpMYzJITWxzeFdaYlBLeGFTSEdOaEMxZDhtMlg1Y1JhT0pFUy1JczNvYTJaMGhOanBwVQ?oc=5",
+   "source": "TicketNews",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-24T01:19:30.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -4497,6 +5109,15 @@
    "publishedAt": "2026-11-23T20:21:32.000Z",
    "keepDays": 21,
    "country": "UK"
+  },
+  {
+   "title": "Axie Infinity Price Today | Live AXS Price, Chart & Market Data",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZFJjQU1mUGpnVC1rQkJDRHR6TXYxaUI3QUZiNE1KeTRTa2RqM252ekU4Nk42VllNTEx0R2t6ZnR2ZHNIU1REOXp0aEl6Qk44bVU1QWFnWE4wNjB3bHc?oc=5",
+   "source": "Binance",
+   "category": "Live entertainment",
+   "publishedAt": "2026-11-23T20:20:00.000Z",
+   "keepDays": 21,
+   "country": null
   },
   {
    "title": "There's a huge Black Friday sale for Broadway tickets right now",
@@ -4798,7 +5419,7 @@
   {
    "title": "Disney World reveals Pirates of the Caribbean ride updates ahead of 2027 closure",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92cDlxdXAwSWdrVUZqT3FaVVk5UVBOZTNrWnMzTU85TGMyZzlfRWNpLVpzbWI1a0UwU0hHYzV0Q19hbnRNOS1vbC1yNXpnalRPY3g2eWJnTWZMLXYtaEZDT2VLaHFlcWwwVjdZcDhHQWZ1UQ?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-23T12:08:17.000Z",
    "keepDays": 21,
@@ -4807,7 +5428,7 @@
   {
    "title": "Chester Zoo welcomes UK-EU deal to ease animal conservation transfers",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93YmRzUWpRMEhwNlFNZ0NZLUJpQjV3TzdwNU9lblZ0NkdjS19KNHhqaFhCc1FUOVdWVzJlVlRkVm04cERRWjBkaXdHekwzbkxLTUpxRUlvRGxnRGt6cUw1YkhZckJBb0hpSGVOWlBFR3lWUDBNZ3c?oc=5",
-   "source": "blooloop",
+   "source": "Blooloop",
    "category": "Live entertainment",
    "publishedAt": "2026-11-23T11:48:14.000Z",
    "keepDays": 21,
@@ -5318,15 +5939,6 @@
    "country": null
   },
   {
-   "title": "Convert 1 AXS (Axie Infinity) to NZD (New Zealand Dollar)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83MXgwREhpbDFiX196WVExYmRMbkQybHQ0Z2FwTS1xb1lvS24xMkQtY1k2dTBUbVlUa2NxcDBzYUFQYWZ2ZDJ5cGhJVFBIMXRrak5lQXVqNA?oc=5",
-   "source": "Bybit",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-22T16:48:43.000Z",
-   "keepDays": 21,
-   "country": "New Zealand"
-  },
-  {
    "title": "50 Christmas Gift Ideas for Theatre Lovers",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZW1PY1NqQXZwcnc1NWNlT2JyS2J4dkpONFgtYkNfaWdvc1NJbDNQT0xRRUs1a05kd2tzVGNiZWVuWXJYSTdvdm1nVUlZbEhhZFh6NHZpMGUxYjVFek9ldmM1YzVDLWkyd0pCajFhUXhMY3lrM3p0M3hNempNdlRmZ0lfbzJlZGRPUDBaZDlB?oc=5",
    "source": "Theatre and Tonic",
@@ -5532,15 +6144,6 @@
    "publishedAt": "2026-11-22T01:16:31.000Z",
    "keepDays": 21,
    "country": "China"
-  },
-  {
-   "title": "Convert 0.001 AXS (Axie Infinity) to ISK (Icelandic Króna)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0ZWphbXFmM0ZSeDZxSThLY0djbHNodHJuT2ltaG1IaHkxbFhvUWVFRGF6VUZzQU1NbUN2YW5EWmp1T1NuN093MXNLZHp6YUFtX2Q4cHFuUzV0SVgyTXVZ?oc=5",
-   "source": "Bybit",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-22T00:00:00.000Z",
-   "keepDays": 21,
-   "country": null
   },
   {
    "title": "Yatra Online Q2FY27: Net loss $0.03/share; revenue down 39% YoY",
@@ -5863,15 +6466,6 @@
    "source": "AT&T Stadium",
    "category": "Live entertainment",
    "publishedAt": "2026-11-21T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Music Giants Deliver Strong Q3 Results as Streaming and Live Entertainment Surge",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZi0xWWFoOTBSd0plcWlpWUlLWTQ0MmNuTGk5NXVTMWhiRk5KX2FJSzlfejN4ZVl2eWMyQ01PTXVtRWhFR01ZeEt0U2lURmtkMzNsdDluZEhucmJMRTBLS1l6NERIRlNOdGhKbjN4WGpSWjlCRmZnbVgtc21lVFdWX2FXNkF2TzZuVnc0SzlwRHlKcUZDVzRKXw?oc=5",
-   "source": "The Hype Magazine",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-21T07:00:48.000Z",
    "keepDays": 21,
    "country": null
   },
@@ -6587,591 +7181,6 @@
    "country": "UK"
   },
   {
-   "title": "Beyond the splash: why water is becoming the attractions industry’s most powerful interface",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmZXBQOGFOWHNJUFVSNkNTSDVwSXIyMHVBNW5EdmkwYXI0U0MxSHJ4THhKcG9LcWlDVW1OMlNlYXNMNmxFcEVtMEY1U29ack5vSlhxLU5zWnZwVjJBbE5Geg?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T13:29:32.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Ljubljana and Calvià named 2027 European Capitals of Tourism",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTVdXYU9vVTNOaE5jbUoyVFMwcEw2a3VWNXhPaDB0MjloTWxRTnB6YWJ0bEQ4NFZBalB4YTM2bF95Y3g2RDVLZEIzdlBKMG0xS3pvV09qb3JYczVtZmFzOVg5b01RMkNyay1PcjFrNmkwclpqSHF5eFdrT2llUHFvQXdOM01kYjllbWdzTFRfUGE0cnBpQWRXTw?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T13:03:14.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "VidantaWorld's BON luxury theme park unveils largest outdoor animatronic ever built",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01dklLNnUtWURmS0E3WXZlMVNtcjZ1ckR1RC1YYmlLSzVZekEwMnlmckdpUUhnLWRJb0NuLWpCcHhDU3hiVjlBc2pvVHlvcHg3ZlVIUmxONjVabXBBQ3IwRGQtZDZ1Qno3MUY1UXVMejJHRUd2SmRTX3hR?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T12:59:25.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Tripadvisor Adds AI Planning Tools, Booking Flexibility and New Viator Features",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYldTeVlJQm5yR3pvQlNrT3RzYzEyT3NpTEN6ckc1TW1ZYzMyWjZUNFBXemtzZWNIX2Q1YkhqNHhOYXg2MUZPbXh3ZjBMVmJlb09WcGJCWDBWUXZXcDZUZlU5SHdDbVdWd1B4SmdxLXBuSjV0dDlRd3kwQmZBZmk3RnZ0Q3JTbmI0VnVTUWtyRTVDSEFWQldOZlFQbm1jMTBUamhZLUJlNHVZVmgzVEthUlRka28wVWNIR0I4S3puRQ?oc=5",
-   "source": "Travel Pulse",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T12:46:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Live Nation plans subscription service as All Access reaches 14 million members",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUW5BX3l2Q3FPcm1EY1FldDE3dUdYLURpNzZTdEdZaENxQzFmY25IbGJzOS1oQ2NfbnprS0t1Z2xKUDZoemM3UHBaMlRkMGNPNXVxaW01QmlsdmxBU3dhTF93ZW9aRzhUUUNwUWFOMVFNOXByT0Z2LUdwUm5XZ1c4MG5sLTliMnhRZDhhTTRDMVdmVW8xVlo5U3JPVmE0NVhjRmRiVG5zR1A2dVNO?oc=5",
-   "source": "RouteNote",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T12:38:06.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Beyond the stage: Why India’s concert boom is becoming a powerful economic opportunity",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0lqb1VLcVdCd1BuM0MtNTJ1dlp1N0JSRkpnWHV2WEtEcDdTMExUOGZ2Z1JRR1VyT3RDN2paMjN5ckllVWJiMHUtQnFGaGZlRERKQUZFY2d2U0ZQaVl4RUo1X29RSlg2T1JzT1RobVhkdTJaWjVHYTA2VDkwcFlXU3d0WmctQ01QNkRkYkdsekVwUkdMRGZrT0tUV3c5b2NQTTJETDVlT3NzTWdYN3ZDOG9nQl96T1d1Vm5DVFBwYjVjT005?oc=5",
-   "source": "ET Edge Insights",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T12:36:05.000Z",
-   "keepDays": 21,
-   "country": "India"
-  },
-  {
-   "title": "Universal expands annual passes to include Epic Universe",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5eHhldEpvYXUzd2JJRHMwSDJEZlFBcWFlTGR6Qmc0blltLXFfNGJSMFRRNlRCS1QwYTdBR1BQMk9QZm9CS3FJS0VqRnExT2txTHpNejl3anA5V0VhSjgxQzd6MFZjM1ozZW1vZWFxQVM?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T12:34:15.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Capital One rewards require weighing miles against gift cards",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1JZVVNXZGJJSVVkbFRmVmdBY05Ta1o3c0NVWFYyYld3VFZMblNvZjdoWDdoQXZuZTE0YmJ2by1xbVVkbno0SG9SV2tjbHJtRUdrcTZCTEVUWmFVXy1ISWRhXzZrcHU1SEpSVnR0ZmhZWkpzRjVpWXdvdklRNElvcTVERVVYZ0RuUno5Zno1dkJUbmZ3cEhudlk4Nkg?oc=5",
-   "source": "InsideFlyer",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T11:45:45.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "SSA Group celebrates reopening of Snook Haven Fish Camp",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zMF9pcUo4NDZkWUtEbGV0OHZzTFBWYlRsa1N0RWxXQnBqbVJuQjhJd1ExdWdfbXhGNzVzWXFjNEpjRzJmYWRYeWljQk4yRlNzeUdhRjBCXzMzVmM?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T11:44:10.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Society for Experiential Graphic Design names winners of 2026 SEGD Global Design Awards",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HU0JRWkVkeGFKdEVyRmhyY2JnOXRsQU16cTUwRWFvRURkUWZ1ZHZFLVphaFpVM29hTWVVZ0IzVE1nSHRoQ3hCSkl3WFRsMlBOdzE2eGd2NnRDVTJzUFFrUnZ3?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T11:44:10.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "DOF Robotics presents BumbleBee attraction in partnership with Hasbro's Transformers brand",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVmJmQlJNbGtHeVhoTzZEWE9WVVhYMC0tQlBRMEN5WkpRT0RJSVViVklQM1J0aDRYVXFTRUpsdXpmY090cjJVeERESkxZdjVvQUd2dWtrQ1M2NVhVLTBpOWt2aUJUXzFt?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T11:44:10.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Kennedy Space Center unveils first-ever roller coaster",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WMTBuOWdSVlE0dmhJMjhqaEZPa0RaaEtzRDF6X3hwT0lfNTNzNmFIUW1MWmRBSkZZeExOSEhPejJpVzl2WUx2d3dtQ3RlWWFFV2V0aldScDR6dGl4UVpZRzh3OTlIUmJHNW1WVA?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T11:39:06.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Fiona the hippo dies after eating visitor's hat at Cincinnati Zoo",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LZmhsMWotbXZfRUZ4M1I4SE42dm9QSnlGOVItUzBLXzNBU1prYU1ocGlMU0ZaMUswSUMzZm9EcEdhSERteG1kdjFWdmV0THo3cGtkTXVyMDd5MktLcU11VFpSRHhNQjl5?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T11:34:03.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Tui Musement markets excursion programs for the Christmas season in Europe and the USA.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjZjNjhnczAyQ1JlZTBkek9UN1dpVWRIa1dRdG96NHY3UXhDSWU3bWwya3Y1LVFlazlSZkxJTm1JSHBIMkFIMEpua3YxcWpQSTVRbUJhcll6RmV5aTFpNDRTd0hrZjRmS2VzVGE3dlBsb3dvd3V1ZHg4S2VldHNVeEJrcHgxTzAxXzV1ejdXTk1rNEJ0UFI0MzRINlgxN2RpTTBEcXpQQjIzY0FZTnZmYlZBV00?oc=5",
-   "source": "Aviation.Direct",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T11:28:06.000Z",
-   "keepDays": 21,
-   "country": "USA"
-  },
-  {
-   "title": "Even a small travel agency should have access to smart technology: Syed Murtaja, OfflineCheck.in",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRTFicXh3NjBBSVJNMFdOWHNSTENUZl9leHZLT3l1Q1E0WFpYaFlpdlFDeFgycnlHc0NzWmJSQXhPTGI1VWRHM3NEZHpjUkNDaWpVS3lFMlJJc3hEQTRvTDhWVE5wdWphOWxSeVlyeTVZSlJzTlF1cy12NndfdzBqOExoMXRYMkpDMzJJUnkwNjlZSkRiZlZfTWZ1R1ZYTW83bG9FTFQxaHRhMjZzYkFWSlo0aGwwbHFYZS1BM29n?oc=5",
-   "source": "Trav Talk",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T11:15:38.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Archer Hotel Charleston to open in January 2027",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHBpMTh5NkdBUXk2NWNtVVNHTGcwYTdMc2kycF83RHpod2FQQlhCc0ZsN19OUk9HMl9ITUNwS0I1cGtwRWhEQ295UmR4RkVCWXE2VEZ6Y0x4Z0pIQlBKM1hSamUxaFlNWVVQYl9Qbk1ac21OMGVnM1ltS0pmVUI4R044X0NKc3dtdVd3aHdTd1pUalFQNTFZak9Tdw?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T10:21:48.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Santander Arena Celebrates 25th Anniversary with Sold-Out Sugarland Concert",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczRoVHl4YUpGSlBtQmozc1IxVHh5STVJcm03ZzhTdERReUctZXYxbGp5NkkwWlE1ckF4aDZmbWg1MnVPcjRDdjl4VkZBUFc3NjhmNWF6cUMxZWExdlh6TGJiQlpNdWVSMFBjV2UtTGpmcFZFYm1qSm1GVEU4SnFvLXVwR1dZbHUyLWFsTjE0Qm15NjB5UW5yZnlVc2lDOTYzU0RZQTB0NmdXMWFH?oc=5",
-   "source": "Berks Community Television",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T10:16:59.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Live Nation Entertainment (NYSE:LYV) Builds a High-Quality Breakout Setup",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWHpYVHFrdVpwbGxYQjJRZG1JY0tGVl9Senp1a3J3OVZkUXVzdVNBT2dvaklzMV9UaEdUeTNHQmFVRTF1V05veVFtZjJlajZadXRrOEo3S3EwdFNjb2Q4enJ0WXREOHJURl9qN1lDX19nbjkydm5ZWXloM0FkU0hkLWkzWDcyTnFvNWc3ODJlMFZOVzFZaW5KaWZlRU0zT2tfVW1Kb2MxRjhTUVlrbmxBdUJzRi1TaDYzZmQyY2FR?oc=5",
-   "source": "ChartMill",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T10:11:09.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Dune: The Experience Officially Opens In Los Angeles, Bringing The Cinematic World Of Dune To Life",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcktSUnVOQ3lQYlpzeE53V0FYMEtlSlYyYmNNSXAwMWVmZEM1X2VYT3hrTlQyQ01fbnZ6Nk0zbzhaOW52UmVXRHFyM2RnWHl3dDBTaFNjXzlQd2xyX3h4dHlIT2M5S08wNGs2d2RkREstVXBtbkNWSlNmczFBSTNyTjBDeHBsYXlmTUhFYlVsaUlndDNJdHRlWGRSQVlndi1mcS1YLUxTNEw4aGtiaTJMeFZ3ZGRZbTVwR0tqeE1iUGd1cGc3TVg0MWVfdDRCUzRMZFlqUmpR?oc=5",
-   "source": "Fever Newsroom",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T10:00:00.000Z",
-   "keepDays": 21,
-   "country": "USA"
-  },
-  {
-   "title": "Santa Monica Pier Welcomes an Authentic Swiss Winter Village for the Holiday Season",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlRueEJnQXVoLUZlQVlwN1pmb0RfWXVLZmRXWEpYNjhBelFoR2M0NTkxOW1idVBtOEN1SW5rMzk1cmFIQUZFci16aVJ4MC1mb21TMU41akVIUXNjSnlxcWNBRUdUa19hLVRuUVZCc05YendhMEZuYlJPc0E5MFBBZTdTOTFZZTlRak1maEpNOWxROXZ4dkR3NnhHWW1RMW1SZUphcnZJeGU4aG5DTmNSRDY5X0hrT3psRExwc3VFc3BqRkhr?oc=5",
-   "source": "Fever Newsroom",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T10:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "LE Travenues Technology Ltd. Share Price Live Today",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalZ2cnhGenVNVlFlN0NKeW1ublc3cW5sOGp6NzBOV0NWVVNOQUIzWkViMHF2R2JNRjN5aWFvUUNFV3JvdzZpVmUyVEpYd0w4enpjWlFyUmhZTGdMb3VZLTJ4Q09pNEY0WW9RVnJudmtfSHl6TVp2YjB2Ymw0R2xFWFlEbmVZVTZEWU84?oc=5",
-   "source": "CNBC TV18",
-   "category": "India travel",
-   "publishedAt": "2026-11-20T09:59:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Theatre industry grows, but challenges threaten its potential| The New Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaXJpWDZBN21oNkZzbjBiWF9ES0dDYlBSR2RvQXRSZk5GcFZ0dUFyNTVzNXNLeXFxaDJ4aUszbXZVLU83ZWNfUXNjRmw2VGJtWVhXQUhvOXkxZzY4dVZvZ1RGWXVIUUlzM3RhY3B3TVBqQU5WU3FxU2VqNFB6bUxKakZWNlVtYkJQVHA1Ny1xUVBCd2ZCaHZDeDZMcTVFaEFsNnpEc1B1bXktT0g2ZFpHZVB5bEFFaUhNamIw0gHAAUFVX3lxTE1UTGRaUGNaWTlMc2lFT0RlVE41Q2ltM3F4ODhGcm9lUGtSN1RjazRzZEN4MVVDRDBGXzI1aWxWV2FOaWRrT0cwelQxUWdnQzJlb245WVZRU1ZCQmdlZW9ZRXp6Tk1pRUZubjhhWEl6RDdGQ1gxNDlNemd5cWJiUDZjZDdHdFpibHlCRkxHcnc5SU1xdXVUellKMDJpUjR6QWwwVHZjcU1waWZ4dE0yTVVHdDdJSHJaYnB6M3Nwd05CMg?oc=5",
-   "source": "The New Times",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T09:05:41.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "England’s Heartland to launch new tourism routes and bookable experiences",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0JhZkFZZVZMUUdzZzk5YkR5aUl3cVN2REUtZlFQdzcyMDFERGNMMVEzbFFXb3E2Y1U4cWFUYTVWZDBUWGRRdnhtY1RHSFNXel9WS3VmSWhkcHlBMlFsdFRQTmtGYjhzN1ExUXJxa2JFVDF2blN0NW5VOW5QQnQtckFqYnRKd29uZVFFNWg3SV9KUldkVUE?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T08:16:21.000Z",
-   "keepDays": 21,
-   "country": "UK"
-  },
-  {
-   "title": "Berkshire-backed Bending Spoons to buy Mailchimp for €3.35 billion; announces €1.18 billion private placement",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcnhlazVSTnJOWnJtMHZHTmxaQndMVVpuMEpkQzhoeTlfX1NPSGdRUXpnSGhpNlIya251MGh5RFYtM2p0NHpCOWl1bzJYZkw0bU9mSDUzQ3JMMkxHMzJLMlFHVF9YQlhJRVhFQUZwTzFsMEdORkw0VGxYNDRhNVM3bTUxcEF5dWJ0VHhSd0VnY2ZsUmt6VnBVMk1YM3prdVFjQWk2YUFaY0Q5M3R6QWYtLUNkblVTZzdzQ2g1SFZwc0NLcTJlbjM3S0psU2NzOGRlZEpSSTBsU1J6MzhVUi1BV0Q3SXVIU2FnS0E?oc=5",
-   "source": "EU-Startups",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T08:15:41.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "London theatre’s big Black Friday sale is back for 2026",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzdyQ1BKNF9YUFg4bV9GQjNBRGxvNmZ0ODB1dTY5cFNoQXhPV2VxZTBoTnk0bmxqbmZwWEZwMS1laHR3Mnk5ME9NMGF3Wk91SGNRcDVYbEloSmxEemRuWXBqNmJ1TzRueFJjbTFlcHZRSGVlck02QzlhV1liSkVoOG1sUG9veUFTbHNZcg?oc=5",
-   "source": "Time Out Worldwide",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 30,
-   "country": "UK"
-  },
-  {
-   "title": "Live Nation Entertainment falls 2.38% in Friday's session",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFpvSDN0NXVoYU50Z2w4NHRCUWJ1dkxIeHlGSEVWMFhmOHpoaUVLa19aNlNDV25oX1RVT28wdGc2NzlYNGp1aWNHZXAxOGNoNW40NEJHalczZXV1Szd1Tzh2Y0JMVjRKcS1HZ056Y1FpMXJTMmt5YXREN3pNVmtKVUJ4Q0FlZ1U1Z3BsUXJfUWk?oc=5",
-   "source": "Global Banking & Finance Review",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Top 12 Best Activities in Iceland",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03VTBZQVczc1NsN0ktOXZjUDVZMWpWcHlIQTBCWTZEYjZKZ084LThjWE1BTjBIVjNUNi1LRmdrbTd5aWlxcGlNeWU5RW5mNnNKX1FneHUwLTNGSTdyYTFuY1A3UmRnZUJreGJKOWMyLXp4NTVublVhS0lLT18?oc=5",
-   "source": "Guide to Iceland",
-   "category": "Experiences economy",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "HBX Group partners Cleartrip to expand international hotel offerings for Indian travellers",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaldYcGFKMExsWC1PM0FNUFpLQzJEanE5OFVaNzFuMjRvcTVpcWkxZjBweks4b05USmluc05RVUl0LXhBZ0EyS0F0WXVVNUJIQTBHQlBwT0RCUzVrQ1VJX2xWUm83VEJDS1hWWmlFS2hDNXpxSXk2ZnpfWF9PcFExM3pmcE1mT0tORS1SNlRIdDdpYTVJNVJFaHM2S2swZDdGQlBjel9FUjc1T3RpRDZOYjlTX1g1bXd0YTRZa2JHUDA2YUx5Nzk5eWU4ZTkxa2k0c3V6aC1maFJTTktPMnJoQVVJRTBLOE5mMzlEOEp2YTBDUdIB9wFBVV95cUxNY2QxMmt1T3FJX1pFT2N6d19TT2VQR2hiSlVfR20tck1MYmMxX2RFZW5lYzlQNXl3WnU5RHU1MkMzc2hlcVlKYUtfQ2xXTWFwTjVfTEczd3BaSHE4eHZVQXAwYm5PSlpEUlJFOXBETmJwNzlQNklqcC1UZkk1RXQ5WWNnRVJJalVXaXJGelJKRUFzZWVuMVJUcUl6cEhTWmVDd0JIaFE0MjJ2T2w0NnZqSTZzd0ExQmpaZ3NVYXVCNlg2elhHaE43SEFZOThPbnBpdmlxS19tRDg2LVhLRE9TTmNQSlZfS3dkVHpQLVdHdUtvOV9FU1NF?oc=5",
-   "source": "ET TravelWorld",
-   "category": "India travel",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": "India"
-  },
-  {
-   "title": "Live Nation Entertainment (LYV) Stock Price, News & Analysis",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YWFI0YmQ5cFY1WGNvZ09SSGYxY0RLUlNpLTlrLUVRYmV2WVFGelpwWFBOSlRmVWFmSzJUUEE4bXJObHg3MHRGZnVxdDNZNTNjT2c?oc=5",
-   "source": "Stock Titan",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "How Often Are Tours Canceled in Iceland? A 2024-2026 Study",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LUzJuV0g1dE43SHIteGIyMGpXN3A1RTBiWDcxdFNIUHp0SWVCMmkyLUk0WG5KazhkbnU3TktCbnlQUXFObjhnNHRIQk5NRERZcUV3Wkp2MUhXREN5b1RPTmJPcms2LWhYVEN2VGxfTExCbXcwdWc?oc=5",
-   "source": "Guide to Iceland",
-   "category": "Experiences economy",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Brogent and United Parks & Resorts to bring motion theatre experience to Busch Gardens Williamsburg",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uXzV2eUxHTGJldjZlSEJFdmlzSGdKWVhtQzNUbHkwV2tpOHMxX0xkNngzYU0zVEtkTkFyYUc4S0g5b2dkNXRhNGZUN3Z1YTBaU3JnaHhYZ2dsUzI1NUlLU1g1N1JjdzZ3Mnc?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Yatra Online (YTRA) Stock Price, News & Analysis",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUb3ZqWWpMalI4OHlFWHVkdmMyTHhzclFQUUFnWTlXS2hOeHVNZ3poSzllZ1FMQlF2QXVIcUQ2N2VnVlpRVkRVYlJ1eVpaeWxJckNJ?oc=5",
-   "source": "Stock Titan",
-   "category": "India travel",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Easy Trip Planners Q3 Results 2026 - Find Easy Trip Planners Q3 Earnings Result | EASEMYTRIP Q3 results",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkFkQjBuYnpxbm83SDdSYlpRczhtMng1YnZabHk5Q3JKdzd0MEJuM3NST2pjQmdkQUpES1JWQkdlTlpxbDlhaTgyWUJJMWs4QzVMdjNGb3JHVWxUZ3JIR200aFljUWMxSXhybThMdTVkQ0RHOTIyYzUzSXNUeGg5ZW5uQWNoTUU5VjRF?oc=5",
-   "source": "Livemint",
-   "category": "India travel",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Live Nation Entertainment | Ticketing, Merger, & Antitrust",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVjZ4SmhSVHdwZjVxYTZfZ1l2QnhVR292c0NITW1TWGh0VEMxU25IZ19OU0FkZGxDRjVaRFVvLUdNb2ZfSVV4YzFpRm5LRDVvdUtCZFA2MlQtSEgzdjk5VmxBQXBEZ3UxN1E?oc=5",
-   "source": "Britannica",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Highland Park vs Saint Viator - Girls Varsity Basketball 11/20/2026 | Live & On Demand",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOTA4S3FJdk1seVV6OHgxbkh3RFVmYmRIMVd3Szc4R25CbkVjX1BqeHBlNEVfN25zQ3JhUXZvR055QlNEbFN5WFVjZUhRMGprNno0d2tvMllOcktEX1NBZW9iSExWQThMUEpZNERFQWlXVnJxdlJVTWlSZ1B6eHBrZVhST2lDS2oxUHR0Q1IyT2Q1bEVfR1U0dllPcklPc1JnUlR2Z05ZYlE1TDY1dDZKV3hiS0xrQ05XSnFkdUl3N3hoWnFsNzBNMVl3dEpZRnlVS21PY1NMZmIxNFdPaTNZMURGZ3Y4aXlSNHlqWFl4QUNNQzQ4ZEpKVkVVNEk3N3hLbDRPVTE4N2RtREtuOXBLSHBqS2R3VFc5WTNDQzViejEwY0NoNjhtdHRFWmNTNEdtTHpkOQ?oc=5",
-   "source": "NFHS Network",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Easy Trip Planners Share Price - Live NSE: EASEMYTRIP Stock Price & Chart",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRU05vM1pQc3p2aTUtVFdqdXMyUWFQdWI5R2FxaHRNVlR5RzhQS2lxN2VOdVZJUkFvczR5VXIyVTJZU2cwOWUwRUFiX0tzYUlLekpmVTVSWHBKaWFXSG41c1hlRnNqXzdDQUZqNDR3?oc=5",
-   "source": "Upstox",
-   "category": "India travel",
-   "publishedAt": "2026-11-20T08:00:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "TUI stock slips 0.99% to EUR 7.00 before Xetra opens",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0JwVnVSN0h0VGktbHk1dVVPdEFiM1pfUV9ST0dJMUxzcXdFaTJQMVp0Rk1yLUFVRnJrRUU2OTZobnJ1NVhQWkNfUXJ2a3VFUlJ4ZjFhMmRPLTB3OGU5OU5kNEF4enFsZGhOUDZpZ214Q2NnUzh2VmVIU1poX3VIRmlmUGNGN3NVVHdUT0xZaUxwckIzamExMHd2Q1hFb1NXbEd2Wk5SS3lZM2FoMmc?oc=5",
-   "source": "ad-hoc-news.de",
-   "category": "Experiences economy",
-   "publishedAt": "2026-11-20T07:52:12.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Ravenna leads growing interest in emerging European rail destinations for 2027",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTRWa0RlODd6UDJMSUpIVU9nSFpnekdWa3dlc0R1R01DOFRsUENIcWxQbExGOW1LNGV6R3M5NkxPMXZJX0ZkYkRwaFB4NFNkLVJ1c3pFclBkdlp0alZiVFZCcWdrZGl2MENKOExYS0V3amIzVUNYdkZSWEdhdGlFZTFkbEpYelljZDlRcmQ5aw?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T07:31:48.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Air Madagascar brand returns from 31 October",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03bG9tVlJxYjlVOUVtRjF3cUtCVnZwWUNiakk1Z2RGc3hPNHdHNXdNMmtGOC1XWXpoRmhEaXhBRmFLbUxUYm90cXN1YWVWOWpIcnljV2Rad3dlVktGT0RVdUloQ21DejhCYzlnOFNESWZaYjFVdmFRaA?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T07:21:48.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Travel in 2027: Holidaymaxxing Is Out, Getting Lost Is In",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6eGtKS0xEeXBwMFN6dlMwZHU5NkdjeG94X3F1UUJxMHB3YU1sV0ZvYnpoUzVlR1pOcEtCVS1nTHczSGYxUHpzS0E1dHAtNDBLbUdFV3BKX2JGQTRqRjhOQ3lvVEkyYjJ6R1FoR1A3VkwyNmdnQlR2NUxmd9IBgAFBVV95cUxPNTFUSEVjM3AwLTdkOW5CbzVMbVdjR3o1a3JZcTVObVhLRmhsZlpqZkE2cnpJTUJWbzFSNGptLXh2XzB5OWIzb1p3YUZuekVWbVBpUlJEdTZFTmlidmFDQTh3YXFUTDFPS1BGeTdLamVwdWREa0hMcFZsUFJZZENJVA?oc=5",
-   "source": "Argophilia Travel News",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T07:08:11.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "The Phocuswright Conference 2026 Launch Innovator: Pintours",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjRrVkJ5RmtFaTJqWGUweF9LUEczVWMzZXgwdWlGME1sU3dMeGtSUzI0Ui1PT1Uzd1Qyd2JScHlNeTVLMUZvbmQwNFN3THpsZ3Fjb0x5ZWpNUHRsMzE1QTBEakpQWXRNdXZfZDZVRnRKVVpJYk1oeWJnbUxtRHdHbjdLNV9PbmM4SllYZ0Y4aWhua052d0NVNjN3cGh5dw?oc=5",
-   "source": "PhocusWire",
-   "category": "Industry reads",
-   "publishedAt": "2026-11-20T07:06:22.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Booking's B2B arm positions itself as AI brain for LLMs",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY3RGLUxhM2F1b05YZ0lnekpyZjdUTlBIQTRHcGNsbEZtM1l4akZnbnE4OHVSOXQ5MnBqTnRlbS1hZ3hZTExCcFMzQTYydHdTY2c1OURkeE5NNHlnRHZqX3plbk9nUFh6cXhEWWFETGlaajUxMnNsVVRhemQ3YTNpWGFHb003TEhGQ1h3T0kwVUZuSGxoM0EwcWVkRmFrUQ?oc=5",
-   "source": "PhocusWire",
-   "category": "Industry reads",
-   "publishedAt": "2026-11-20T07:03:51.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Civitatis Pro reveals top travel destinations for Q4",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFFaQnNKdzFBT0JJenF1MGlCTVVaN2s0MjNLdDVJZHM3UlF4Nm9Hb3VsRkxDTjNFSmdxVzUtWExfYUVTQ0MwbVBaYlFkNmpwTVQwVlNnNnoteDROX2pFWUxsNWJvaEt0d0tMb3JnR0p4bmxKU29jUXR4NFE2RjRlQmdvc1F5MjcxMTlMdUpFSQ?oc=5",
-   "source": "Travel Daily Media",
-   "category": "Competitors",
-   "publishedAt": "2026-11-20T06:59:50.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "More Than 80% of Americans Want an AI Music ‘Kill Switch,’ UMG Research Finds",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RY25UYlpNa1IydW9vcWhyUnV3OWhRZDR2NkY0R2ZhYy1Fdmd3UjlTS0phd1hETjNjYkpScVZ6OHk3Y052ZXItU003SmtGMVpoSkc5YXotaEJ3TDhPck1zQWc0NnJRbXB6SUVqWHQxeEpUTzN4MHhUSmt0S18?oc=5",
-   "source": "Digital Music News",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T06:20:41.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Camouflage: Designed to Deceive",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3ejlyRUlTZVBsQkJRbVp0R1g4UGZqVW1HanEzWmZwZzdBcTJDd3VZXzU4UTZMUmpkQWhhNl9mV3pSQlNJYS13S2s1LWk2eEJldk1uNFc2enFoRjQ1V1dfRWlPSTU4T0U?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T06:12:40.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "JetBlue Fort Lauderdale expansion adds two new routes",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczFyTFdsbldlNks5UlQ3VlVNd1NzUHhfazNjaHZ6Sm9US3F4cnJGYVU0ekwtUS1MU01mc0IwSEtmdjkxNEJXM256ZEszUzV0R2Z0Q0Rwc1I3d2p3SXR5QTF2bHYyTE9iU3p4RjdUSkZuX0FKbjA4RkZuam1YYkZmeWczbEZHZi14R1NsMXBqTVpCN0lqc0hNRHB0WnRvZw?oc=5",
-   "source": "Travel Daily News International",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T06:06:38.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "She's Not the One: Ticket reseller StubHub under fire for Robbie Williams show marketing",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTjBfRE85bENUd0tBeFk4bUJYcWJ3MWgyRGlpNjJxQjBzUFV4akZzVWlNZ3B4emEtbVNmWURlN1FaeTc5VUhPUDlSOEpFTnBvMHEwOHZQeVI2MVE2SE0wMVpTek5vdHlVeGxXZ1hEakYtT1FMdGdsQkJ5S0E0Zm1aeVRGQm16N3o1NWdPc2l3R2txYTNZa2F5anZCVWlGR00zRUpfZEdXdWFTNWdoWWcxcGJuWjhBSjc3ek9jUGNhOVdBNzFKMkhfNW5NUzg2bWtlX3I3MTFsLWhiWWhqVjVYcmFCMlZ2aVFqT3dYamEwZDBTaUprZ1V6MnB1ckh2U3VS?oc=5",
-   "source": "NZ Herald",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T06:02:37.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "TCM Cultural Experience Center",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySWZSVnNLVTZUbVYzWmp6S3dmNVcxQ1ZhRWVXeUJmb1habEFORkJtYVp4LUJjSm5ud09zYndxYXkwUlpHMzk4bERWNEtvbkZCam1RSlM2UTBTUVZ0RmlTOUNNRGhUSk0?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T05:45:48.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Family Alleging Hush Money Over Michael Jackson Abuse Sues Estate Lawyer",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMENVMC0wblBZYXN2TFhrTWsyTnpHWmxUUUtObGtJQndoWmU1Yk02QnhDTENtUzZNVk1lY3BLWHdsUTBxNndGazBvUlBmVjI4bFFORkg2cU16cG5qVWZBU0lEdjFYd0ZXUDBDeklNV2FJc05pSEV6Njc2SUYzQ1c1NDNhdW45VGw0bElxazdR?oc=5",
-   "source": "Digital Music News",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T05:45:34.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Airport Shutdown Wiped 65% Off Riyadh Hotel RevPAR in October",
-   "link": "https://skift.com/2026/11/19/airport-shutdown-wiped-65-off-riyadh-hotel-revpar-in-october/",
-   "source": "Skift",
-   "category": "Industry reads",
-   "publishedAt": "2026-11-20T04:00:00.000Z",
-   "keepDays": 21,
-   "country": "Saudi Arabia"
-  },
-  {
-   "title": "Ticketmaster Outage Delays Fans at Sioux Falls Volleyball",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHYwWDc3Z2R2RnZIWS1GdVRLek41NGJlNGk3YkRobG9NMVZ0WUdzRmVRUWNkQS14R3hoN0xUbUppOEp5TTNybWhPbDdqN19NLWJleThOMW9nT291eXNuSzNsN25SUU5SM3dVdDRsZkVnbXRaOTNWMlRiamw3V3NqN25xSkxDQW9ReERhdmJSSGo2YW83VXVsU3VDeWlzMUc0ZmhkaERBXzFJTVJDTDczQw?oc=5",
-   "source": "Wisevoter",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T03:17:52.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "The Robotic Art Experience",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBETmFvS2Jxc0o1ZTcwTnRUNnZYZDFXUEVCZUpJSkdsQXE1OXlFeUdHVTJGeXdtNnZNaXF4d0pYOFVWMDF2bXBaVjhaYnpFNTlrdFdHRnhBMzJCczA4NWppeEp3?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T02:30:57.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Korean tourism startups court North American market at US industry showcase",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVdhSDBoOGx3amJVX2JxUG9ORnBabVEzWVVORWZrYU16clp3dDJMSHJmY3VOTVB2a3hzaXoxX2F5amlrTEZWOTk1RTBidXVaUlJqMHduV3R3UURoOEp4aXZjUUphZmRlMW9wajIxdllVdGE0bnBIUUs1ZFliZ0FBaGlvMU5ibDRpTlJCRjFmMWYwTzBlX1pDZmMzN0lCdFowRWM0eXpmU21tUzFuM1FadXRGSllhLXJmS3Judzg1cUFiZnV2d2h6THkwZjBwNjA1ekxVVzg5aGJMZW1IRGdDQTlyaGrSAdYBQVVfeXFMTmhBdTBFbnc5anlYN2thM2pqX09jZjdRZEphWGJBUHVKcnBXVlQwby0yVG1sSWFWM2NvSUN4ZVBmUkUxckx5QW53TkZKaUJaelFMSk1UdHBaVFkyUUdqaW1RNFEydzdaNEwzeUF0UTk2cWhzbEZWYzhReHQ2WWpRc21OMnI5Q25ZOTY5NmZHcmdMVGg0eUtUVmh6YXNMRHVqcDRHMWMzRkVEWmxuSE1JaU1sYnE3enpObzVELTJKYUc3bHRCekk1MHVJSmMzUUxqT20teU9vZw?oc=5",
-   "source": "The Korea Times",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T02:25:02.000Z",
-   "keepDays": 21,
-   "country": "USA"
-  },
-  {
-   "title": "Geolocated Storytelling Device",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OSXI1VGNVN0xPd1FTaF85SFhNeTQ4dWVtbzF3dlAxbUlBUy16NGF1QUVyV2dfc2x0N0hJZEg4aW5Md3Biczh0V1cyLTFEMWVHTE45VXgwQnRpS3FHYUlWUUFNc3hQSm8?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T02:14:49.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Hershey Super Sweet Adventure",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzY0xIYUR3NEw4eVBvZEZ4dUFrcjlaTkdhMm4zU0lBNUpmTjdhYlFOTDZFSmlkSXJ5YTdmOVBuOGpsU2RhcWx6dlM0SjFJckxTT2F5NWs5WTgzeFJHN1B1R0J6N0NqQQ?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T01:48:35.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "The Dot Experience",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TeVdjSWhRNDdiQ09BQkpTcXFBUVdUdDBaWWJNNy1YaWNBWDFXUjEwQzgtcW02eW1scEVyUmJWRHZ0MGxaQXV4d0JuSWxmRXBUM1ZCWkozMA?oc=5",
-   "source": "blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T01:03:04.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Gather Brisbane consortium selected to deliver $1.4bn Woolloongabba arena and housing precinct",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmpfdWpZaDdxbDRYcC0xZDhNMHRrTDBOQXJ1bU1HVmc3Z1MxTkVycTZBYW4xclJjOXNPUHJCUnpIM2ZFdU1vYTNCbFpudWdna2d2cXlQNHA3Q1UwcEZxWk9WaElJTGxLWXpGUzVKSmUyZ0ZlMUJQY0hsa05VZzhNWGhuM3Fuc19HZnNvdzhXVEM5eUpnb1l4VDZvVHJOQlVaa0RCSEw0MC1QLTVNRHg3RQ?oc=5",
-   "source": "Architecture & Design",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-20T00:41:50.000Z",
-   "keepDays": 21,
-   "country": "Australia"
-  },
-  {
-   "title": "Starting From Minus Rs 1 Crore Taught Me What Startup Advice Gets Wrong",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHFOaFpkaU1rV1luODBsQm9lSjhSSnM5RFRPWDZjOWNKdDJLN0lSZXo5dzJ0Z3c2VEUwNjNUalhza0VHMFdCX3VwNGpWcnBQUUE3c2dsenN3WW5tVWFlR2ZkNXhlNjQtcEp2VDd4VXJyTGFxeDlNN21nMXpIYWpIdjlhVldRY1VwMFJqN3kzcw?oc=5",
-   "source": "ИФЗ РАН",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-20T00:09:47.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Event Network's Sensory Inclusive Collection",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuc05pck9leXU2WXVuYnkwaklWVGMxT00yZG04NnhsVThLZ3JxcDR3WngtRTRwTVBad05vV192ek5lVDJnN3A2ZGtrQTBLSjFBcU9aM3E3OWlST00ybGxhbDZQUWlGTWxRU0dzUHR1bDNWTEhTUFlFaENB?oc=5",
-   "source": "Blooloop",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-19T23:38:37.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Korean travel startups take aim at Americas market at Phocuswright Conference",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbVNaekVPcXljcEZnMmY5dmVJNkJ6S3I5TnBJYXdKb3RVN1RTczNTWkxTandiRmMxeUg5aTVsbUsxNUlLRlZPQmRlSnNNZnZkcTMtYjRhbw?oc=5",
-   "source": "헤럴드경제",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-19T23:24:11.000Z",
-   "keepDays": 21,
-   "country": "South Korea"
-  },
-  {
-   "title": "Olivia Rodrigo Philadelphia tickets: How to get into sold-out concerts now",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWpwVmR3U3hSZ19Cb05obUdWbnh4Wk5YWTFKWFBvbW1GVC1uTUJDQ3czZFhIcTJ6c19Kb1BvV25qZzVJelBDa29NSjZBVFkxUWwzRWZrOXQxUTgxNkp1bFgxdmhnamFja1Z0UG5sNE1hN0d2bHhDcENKV3NHTXo3aFFmaEEya3lCVm5RT1NOeTJPZDJQeWxZdG9NZUxwUjRVMVVFVTlVcHhYOHdBX1pvQVlJSk1LdUlQYlFTblhHLUJ4Mm9yMllLWDVGcw?oc=5",
-   "source": "Cleveland.com",
-   "category": "Live entertainment",
-   "publishedAt": "2026-11-19T23:19:00.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Dazhboards the travel tech platform rebrands as Hubsteer",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY1N2YkZJTUFBMnR3SEpJR2FsVEVsLTNDOUdROGxMM0ZuZlRpQ2JUYVVLMXpMOVlWQ19IQzB0RjNMb2pVd2J4RUw2cmMzVnRRNXZObkhlOWNFSTlFd1JUNmFrQ1F2VGRDZWFDdVN5dktwUThMT1NmTFZtT2V2UEZHOFFGMkFjMFdrNU1xRTNTckRCYk91RVI5MW1xd29yQzg2V1doSXZkVXZ3NTJwbFl2NjdnUDNGU0k1aHd6akd0T1VKYlc5V18xblR6YTNCTWlVY3EydGJsbzlhc1J5STF2Ml9TMEF6aGZTbFBzV3ZSSQ?oc=5",
-   "source": "WBOC TV",
-   "category": "Travel tech & funding",
-   "publishedAt": "2026-11-19T23:05:03.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "HBX Group partners with Cleartrip for hotel expansion",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmZubEdvVTBsRUdVRmwwYkE0SjlqTmpteXpLM2dacU8wZzQwZmExRWRBS1BiTEZnLUdQUTl0aHE0UUgyOUgtTm1FLWdvTHluLUptV0dXaTlKb3h0U2ZtTjV4T3E3ejFOcXI3RlBsbEU5ZWg0a1VKSEF4Z0JHTU4yV0JySVpCbENkLTJvcHRLSC0?oc=5",
-   "source": "Travel Daily Media",
-   "category": "India travel",
-   "publishedAt": "2026-11-19T23:02:13.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Grant vs Saint Viator Girls Basketball - Nov 17, 2026",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUJ2Q0V4TWsyN0x1QlJnOXVIbkRIUWRicmJkZ2NYbjhQVkFlb1BscGItNmFtdHZEendHTV81bEpXQmprNEV1Y3dNUmEyWDhBd3YyaDd1VzR1V2NUdnVwSmZTSHdCMVMzSUwyZnhILUlNc1ZqWC1xREZ2RFIwaV80djA1YWlRWGUyclJEazl4b09BSkZwbTdEbGxDb2ZrNzA?oc=5",
-   "source": "Sports Illustrated",
-   "category": "Competitors",
-   "publishedAt": "2026-11-19T22:45:28.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
-   "title": "Sabre Wants to Be the Transaction Engine Behind AI Travel Bookings",
-   "link": "https://skift.com/2026/11/19/sabre-wants-to-be-the-transaction-engine-behind-ai-travel-bookings/",
-   "source": "Skift",
-   "category": "Industry reads",
-   "publishedAt": "2026-11-19T22:25:28.000Z",
-   "keepDays": 21,
-   "country": null
-  },
-  {
    "title": "Education & Visitor Services Technician (BLM)",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NQk05U013eVliOV9yRHVGT3V1dUltLUVCV3dvdFE3alo4amhGLUdZTEtFRWluZk1qbVBjeXBQZHBvOW51RFV2eFZGSElGdVVHdzItSVF5dWtsSUNPQTNtVzhvbVBxWjJ1YVNuMkZNVEFSMTE3dGcw?oc=5",
    "source": "Arival",
@@ -7217,18 +7226,18 @@
    "country": null
   },
   {
-   "title": "Headout launches UAE sale with up to 60% off,",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nNmRvN0pLVGgtenVlQm5TSk9aZXFsN1lRVlpFTVVoemZDSWljVjQ3dUpCTXFiUnpHRGh5UG50SnF1UW44aUhhOVZsSzBLMXR1UGthNkRIVmd4S2NkLVFCcVNnWV9NUjB3NWRyVnNhWTM5eVBLc0J0MHBR?oc=5",
-   "source": "Trav Talk",
+   "title": "Headout launches The Great UAE Getaway, a two-week sale offering exclusive deals on experiences across the UAE",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMkRMZmdkRjlMbVhtSEQ4MXRfYVg3bG1JeWxGNXJybzVqOUNiQ29uR01hY2NqTS16bURyVlJOeUg3Rl9MS0I0ajB6Sy1ubGNzT2hObjdNZVBjbkxqVEViZ0hjUFlJUjdsOEJLdjgycWh5UmtVcGxJa29vZW1iN2Zmb05RbnFkVG03dEdGMUxTMjZDRTVvemhGVEswUEpFWmpxM19GRlIxSFlRZWNHcjJrdDlIU001cGdBMVlwancxcE9jbzFGeUVWX055YVRFS1Z6WTN3WDZ6UWlSQTAtdzVPalJVUmtTV3RuTlUxcg?oc=5",
+   "source": "EIN Presswire",
    "category": "Headout",
    "publishedAt": "2026-10-29T07:00:00.000Z",
    "keepDays": 90,
    "country": "UAE"
   },
   {
-   "title": "Headout launches The Great UAE Getaway, a two-week sale offering exclusive deals on experiences across the UAE",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMkRMZmdkRjlMbVhtSEQ4MXRfYVg3bG1JeWxGNXJybzVqOUNiQ29uR01hY2NqTS16bURyVlJOeUg3Rl9MS0I0ajB6Sy1ubGNzT2hObjdNZVBjbkxqVEViZ0hjUFlJUjdsOEJLdjgycWh5UmtVcGxJa29vZW1iN2Zmb05RbnFkVG03dEdGMUxTMjZDRTVvemhGVEswUEpFWmpxM19GRlIxSFlRZWNHcjJrdDlIU001cGdBMVlwancxcE9jbzFGeUVWX055YVRFS1Z6WTN3WDZ6UWlSQTAtdzVPalJVUmtTV3RuTlUxcg?oc=5",
-   "source": "EIN Presswire",
+   "title": "Headout launches UAE sale with up to 60% off,",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nNmRvN0pLVGgtenVlQm5TSk9aZXFsN1lRVlpFTVVoemZDSWljVjQ3dUpCTXFiUnpHRGh5UG50SnF1UW44aUhhOVZsSzBLMXR1UGthNkRIVmd4S2NkLVFCcVNnWV9NUjB3NWRyVnNhWTM5eVBLc0J0MHBR?oc=5",
+   "source": "Trav Talk",
    "category": "Headout",
    "publishedAt": "2026-10-29T07:00:00.000Z",
    "keepDays": 90,
@@ -7296,15 +7305,6 @@
    "publishedAt": "2026-09-04T07:00:00.000Z",
    "keepDays": 90,
    "country": "UK"
-  },
-  {
-   "title": "EquityList launches AI-native cap table and compliance OS",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlRmN2tlRUxjTmlPQVZiaEZjeW9BbF9qeHh0N3FjVXhxcXhxN3dqYmhTUXZXS2lNNDRsVkVLV0d1LVF6ZkZ2aEM2NTJOUGQtbmZORG04SE1GQ3VtaDg2Nnh2LU53c0ZocjQ5dXNJeGZFT3VSem0xMFdsX3RQSnFucnlTS2pSUDMxdHc2cVpjMENXdW5uX3VtS0lOd3VOTGo1OE1PdVhzbTVJT2NaLWs0T2U4Z1Q4V0ZZdDl1eThnU2FpMmPSAcgBQVVfeXFMTXZQa2Jwc1FDc3A2aG5BcF9NN0J4N05iZllRVHBnTUlUS1hFb3htMkVVSGRTVS1ON2E3MDBMVUxtbXJfekFwbzZ3SGxCM0dTV09tUGRqb0ZiUFZaSXNCTllSQjN0eTNmT1NWemZNSjNHWi1ENWxNNlZfZTg1UDVUQWRENzBqeGdzclBmYlJxOHk2a1pHRG1LQjJBbVdtRW85V1VkVXVIc01Qc296RUZfVW0zY0JxSnR2YWMzSnd5cEE0Z09HLVhYR1k?oc=5",
-   "source": "Forbes India",
-   "category": "Headout",
-   "publishedAt": "2026-09-01T07:00:00.000Z",
-   "keepDays": 90,
-   "country": null
   }
  ]
 }
